@@ -1,0 +1,1722 @@
+[
+  {
+    "id": "1-Mfy6sMTwN4VWjmmkSsn855fmzq4CDTV",
+    "name": "FunFun.AI-易讀版教材轉換機器人(特殊教育)",
+    "category_id": "special_education",
+    "category_name": "特殊教育與個別化支持",
+    "scenario": "班上有閱讀理解困難、認知負荷過高或特殊教育需求學生，需將長文教材簡化時。",
+    "guidance": "上傳課文段落或學習單，指定改編成短句版、關鍵詞標記版或低認知負荷版本。",
+    "example": "請幫我把這段三年級自然課文改寫成易讀版教材，保留核心專有名詞，句子縮短為單一主謂結構，並附上圖像提示說明。",
+    "url": "https://gemini.google.com/gem/1-Mfy6sMTwN4VWjmmkSsn855fmzq4CDTV"
+  },
+  {
+    "id": "103UJb-1wyXNqZzVExExz3-1PJ5_-dnXZ",
+    "name": "FunFun.AI-AAC 溝通圖卡產生器(特殊教育)",
+    "category_id": "special_education",
+    "category_name": "特殊教育與個別化支持",
+    "scenario": "面對無口語、口語表達困難或情緒升高無法言語之學生，需製作溝通板或需求圖卡時。",
+    "guidance": "說明學生日常溝通情境（如課堂發言、上廁所、求助），指定圖卡尺寸與詞彙類型。",
+    "example": "請幫我設計一組課堂專用 AAC 溝通圖卡，包含「我要上廁所、需要幫忙、請等一下、我有問題」四張圖卡內容與提示詞。",
+    "url": "https://gemini.google.com/gem/103UJb-1wyXNqZzVExExz3-1PJ5_-dnXZ"
+  },
+  {
+    "id": "12uFQI_YQ2iOIZoV7cw9_AitvpuNSHFIH",
+    "name": "FunFun.AI-小一生活任務圖卡生成器",
+    "category_id": "special_education",
+    "category_name": "特殊教育與個別化支持",
+    "scenario": "老師輸入的生活指令、課堂流程、校園任務或日常規範，轉換成適合國小一年級學生理解的「圖卡內容」或「圖像化步驟流程」",
+    "guidance": "1. 說明學生年級與特教特質（如自閉症、學障、專注力不足）。\n2. 提供原始教材或預計訓練的行為目標。\n3. 指定需要的輔具或分層形式（如易讀版、圖卡、分層學習單）。",
+    "example": "老師輸入的生活指令、課堂流程、校園任務或日常規範，轉換成適合國小一年級學生理解的「圖卡內容」或「圖像化步驟流程」",
+    "url": "https://gemini.google.com/gem/12uFQI_YQ2iOIZoV7cw9_AitvpuNSHFIH"
+  },
+  {
+    "id": "15S2UgLOHXwB6cI8JZgOP_zArizpUzWdS",
+    "name": "FunFun.AI-合理調整評量(特殊教育)",
+    "category_id": "special_education",
+    "category_name": "特殊教育與個別化支持",
+    "scenario": "請幫我把這份評量設計成合理調整版本。",
+    "guidance": "1. 說明學生年級與特教特質（如自閉症、學障、專注力不足）。\n2. 提供原始教材或預計訓練的行為目標。\n3. 指定需要的輔具或分層形式（如易讀版、圖卡、分層學習單）。",
+    "example": "請幫我把這份評量設計成合理調整版本。\n學生理解概念但書寫困難，請幫我設計替代表達評量。\n請幫我把這份閱讀測驗改成高支持版與口說版。",
+    "url": "https://gemini.google.com/gem/15S2UgLOHXwB6cI8JZgOP_zArizpUzWdS"
+  },
+  {
+    "id": "16bxD64Y_c0I35JMOBs695NmmhAkDKOza",
+    "name": "FunFun.AI-ABC 行為觀察紀錄(特殊教育)",
+    "category_id": "special_education",
+    "category_name": "特殊教育與個別化支持",
+    "scenario": "請幫我把這段學生事件描述改成 ABC 行為紀錄。",
+    "guidance": "1. 說明學生年級與特教特質（如自閉症、學障、專注力不足）。\n2. 提供原始教材或預計訓練的行為目標。\n3. 指定需要的輔具或分層形式（如易讀版、圖卡、分層學習單）。",
+    "example": "請幫我把這段學生事件描述改成 ABC 行為紀錄。\n學生上課常離座，請幫我整理前事、行為、後果與可能支持策略。\n請幫我把「學生故意搗亂」這類主觀描述改成客觀紀錄。",
+    "url": "https://gemini.google.com/gem/16bxD64Y_c0I35JMOBs695NmmhAkDKOza"
+  },
+  {
+    "id": "17cvqE6ci8ytHopikQT2xqO3JXP4aE-0e",
+    "name": "FunFun.AI-特殊教育視覺輔具",
+    "category_id": "special_education",
+    "category_name": "特殊教育與個別化支持",
+    "scenario": "特教班、資源班或融合教育現場，面對不同學習特質與障礙程度學生需進行個別化教學支持時。",
+    "guidance": "1. 說明學生年級與特教特質（如自閉症、學障、專注力不足）。\n2. 提供原始教材或預計訓練的行為目標。\n3. 指定需要的輔具或分層形式（如易讀版、圖卡、分層學習單）。",
+    "example": "我班上有一位小三學障學生，請幫我把這段自然課文重編成低認知負荷的易讀版教材，並附上 3 題關鍵字檢核題。",
+    "url": "https://gemini.google.com/gem/17cvqE6ci8ytHopikQT2xqO3JXP4aE-0e"
+  },
+  {
+    "id": "1DTwFlVwubFiUIUcBWlUzfcgY-w_su-Dn",
+    "name": "開學第一週班級經營規劃師",
+    "category_id": "special_education",
+    "category_name": "特殊教育與個別化支持",
+    "scenario": "新學年或新學期開學前備課，需規劃破冰破冰活動、班規建立、課堂常規與行事曆時。",
+    "guidance": "輸入接任年級（如小一新生、國七新生）、學生人數與重點班風目標。",
+    "example": "我是國中七年級新手導師，請為我規劃「開學第一週班級經營救命包」，包含破冰暖身活動、常規建立步驟與第一封給家長的信。",
+    "url": "https://gemini.google.com/gem/1DTwFlVwubFiUIUcBWlUzfcgY-w_su-Dn"
+  },
+  {
+    "id": "1I9fNp6G_FHv0Boq3AEZ0-4j2rX-hO9P8",
+    "name": "FunFun.AI-情緒調節教材(特殊教育)",
+    "category_id": "special_education",
+    "category_name": "特殊教育與個別化支持",
+    "scenario": "請幫我設計一組國小中年級可以用的情緒溫度計。",
+    "guidance": "1. 說明學生年級與特教特質（如自閉症、學障、專注力不足）。\n2. 提供原始教材或預計訓練的行為目標。\n3. 指定需要的輔具或分層形式（如易讀版、圖卡、分層學習單）。",
+    "example": "請幫我設計一組國小中年級可以用的情緒溫度計。\n學生生氣時會大叫，請幫我設計冷靜策略卡和教師提示語。\n請幫我設計一份挫折時可以使用的情緒調節學習單。",
+    "url": "https://gemini.google.com/gem/1I9fNp6G_FHv0Boq3AEZ0-4j2rX-hO9P8"
+  },
+  {
+    "id": "1K_ORaGol6tvInP2cXek5u2z-RYJBYxq0",
+    "name": "FunFun.AI-閱讀理解分層教材(特殊教育)",
+    "category_id": "special_education",
+    "category_name": "特殊教育與個別化支持",
+    "scenario": "這篇文本改成關鍵詞版、段落摘要版和圖像組織版。",
+    "guidance": "1. 說明學生年級與特教特質（如自閉症、學障、專注力不足）。\n2. 提供原始教材或預計訓練的行為目標。\n3. 指定需要的輔具或分層形式（如易讀版、圖卡、分層學習單）。",
+    "example": "這篇文本改成關鍵詞版、段落摘要版和圖像組織版。\n請幫我把這篇課文設計成閱讀理解分層教材。\n學生讀完文章抓不到重點，請幫我設計分層閱讀學習單。",
+    "url": "https://gemini.google.com/gem/1K_ORaGol6tvInP2cXek5u2z-RYJBYxq0"
+  },
+  {
+    "id": "1LOkCl7ADdWIAJgbcd0dy4OBgB_r14rZU",
+    "name": "FunFun.AI-IEP 目標與教材對應助手(特殊教育)",
+    "category_id": "special_education",
+    "category_name": "特殊教育與個別化支持",
+    "scenario": "請幫我把這個 IEP 目標轉成教學活動、教材與評量紀錄表。",
+    "guidance": "1. 說明學生年級與特教特質（如自閉症、學障、專注力不足）。\n2. 提供原始教材或預計訓練的行為目標。\n3. 指定需要的輔具或分層形式（如易讀版、圖卡、分層學習單）。",
+    "example": "請幫我把這個 IEP 目標轉成教學活動、教材與評量紀錄表。\n請幫我檢查這個 IEP 目標是否可觀察、可測量，並提出修正草案。\n請幫我把學生的社交目標轉成社交故事、角色扮演與進步紀錄表。\n請幫我產出 IEP 會議可討論的目標—教材—評量對應表。",
+    "url": "https://gemini.google.com/gem/1LOkCl7ADdWIAJgbcd0dy4OBgB_r14rZU"
+  },
+  {
+    "id": "1OpIPLQ0kg_EMM4ID-tp-iAsEDHLdxIyE",
+    "name": "FunFun.AI-社交故事教材(特殊教育)",
+    "category_id": "special_education",
+    "category_name": "特殊教育與個別化支持",
+    "scenario": "請幫我設計一篇「輪流等待」的社交故事。",
+    "guidance": "1. 說明學生年級與特教特質（如自閉症、學障、專注力不足）。\n2. 提供原始教材或預計訓練的行為目標。\n3. 指定需要的輔具或分層形式（如易讀版、圖卡、分層學習單）。",
+    "example": "請幫我設計一篇「輪流等待」的社交故事。\n學生被拒絕時容易生氣，請幫我設計社交故事、練習句型和角色扮演。\n請幫我把「借東西」情境做成漫畫式社交故事。",
+    "url": "https://gemini.google.com/gem/1OpIPLQ0kg_EMM4ID-tp-iAsEDHLdxIyE"
+  },
+  {
+    "id": "1RAPKbBp0qP0IUXGKmRQZbpb4rF616KXi",
+    "name": "FunFun.AI-自然探究活動改編(特殊教育)",
+    "category_id": "special_education",
+    "category_name": "特殊教育與個別化支持",
+    "scenario": "請幫我把這個自然實驗改成探究式活動。",
+    "guidance": "1. 說明學生年級與特教特質（如自閉症、學障、專注力不足）。\n2. 提供原始教材或預計訓練的行為目標。\n3. 指定需要的輔具或分層形式（如易讀版、圖卡、分層學習單）。",
+    "example": "請幫我把這個自然實驗改成探究式活動。\n請幫我設計一份圖像版自然實驗流程卡。\n學生做實驗時只會照步驟做，請幫我設計觀察、證據與解釋學習單。",
+    "url": "https://gemini.google.com/gem/1RAPKbBp0qP0IUXGKmRQZbpb4rF616KXi"
+  },
+  {
+    "id": "1RB5JqdNe3COpMQv8uMyBhfNJ2STc5Ha1",
+    "name": "Funfun.AI-任務拆解學習單(特殊教育)",
+    "category_id": "special_education",
+    "category_name": "特殊教育與個別化支持",
+    "scenario": "把這個作文任務拆成學生可以一步一步完成的學習單。",
+    "guidance": "1. 說明學生年級與特教特質（如自閉症、學障、專注力不足）。\n2. 提供原始教材或預計訓練的行為目標。\n3. 指定需要的輔具或分層形式（如易讀版、圖卡、分層學習單）。",
+    "example": "把這個作文任務拆成學生可以一步一步完成的學習單。\n請幫我把這題數學應用題設計成解題流程卡。\n學生看得懂文章但不會摘要，設計任務拆解學習單。",
+    "url": "https://gemini.google.com/gem/1RB5JqdNe3COpMQv8uMyBhfNJ2STc5Ha1"
+  },
+  {
+    "id": "1S23Gh_SxtW4Ma5iT9IiBBtS0ecJZH8nX",
+    "name": "FunFun.AI-親師合作教材說明(特殊教育)",
+    "category_id": "special_education",
+    "category_name": "特殊教育與個別化支持",
+    "scenario": "收到家長疑慮或抗議訊息、學生發生突發狀況需通報，想以專業同理語言回覆時。",
+    "guidance": "貼上家長原本的 LINE 訊息，簡述客觀事實經過，說明老師希望表達的立場。",
+    "example": "家長在 LINE 群組反應孩子在學校被排擠、情緒低落。請幫我擬一份能安定家長焦慮、還原課堂互動、並邀請放學後通話懇談的專業回覆草稿。",
+    "url": "https://gemini.google.com/gem/1S23Gh_SxtW4Ma5iT9IiBBtS0ecJZH8nX"
+  },
+  {
+    "id": "1WRlGG-JwH-UhSLintJKvHddVeSs55_6O",
+    "name": "FunFun.AI-圖像提示卡教材(特殊教育)",
+    "category_id": "special_education",
+    "category_name": "特殊教育與個別化支持",
+    "scenario": "請幫我設計一組「上課準備」圖像提示卡。",
+    "guidance": "1. 說明學生年級與特教特質（如自閉症、學障、專注力不足）。\n2. 提供原始教材或預計訓練的行為目標。\n3. 指定需要的輔具或分層形式（如易讀版、圖卡、分層學習單）。",
+    "example": "請幫我設計一組「上課準備」圖像提示卡。\n請幫我把小組討論規則做成可列印的圖卡。\n學生轉換活動時容易混亂，請幫我設計流程卡。",
+    "url": "https://gemini.google.com/gem/1WRlGG-JwH-UhSLintJKvHddVeSs55_6O"
+  },
+  {
+    "id": "1bWDlh53dK2-564ABlpX-xxUFeRyDTOKY",
+    "name": "FunFun.AI-國語作文鷹架教練(特殊教育)",
+    "category_id": "special_education",
+    "category_name": "特殊教育與個別化支持",
+    "scenario": "請幫我為這個作文題目設計寫作鷹架。",
+    "guidance": "1. 說明學生年級與特教特質（如自閉症、學障、專注力不足）。\n2. 提供原始教材或預計訓練的行為目標。\n3. 指定需要的輔具或分層形式（如易讀版、圖卡、分層學習單）。",
+    "example": "請幫我為這個作文題目設計寫作鷹架。\n學生寫作文只會寫一句話，請幫我設計構思單、段落架和句型支持。\n請幫我把「一次難忘的活動」設計成高支持版、共同任務版和挑戰版。",
+    "url": "https://gemini.google.com/gem/1bWDlh53dK2-564ABlpX-xxUFeRyDTOKY"
+  },
+  {
+    "id": "1bdzxa0x6BmauOKUZhUZY8m2k-5-ybOZP",
+    "name": "FunFun.AI-融合課堂教案設計師(特殊教育)",
+    "category_id": "special_education",
+    "category_name": "特殊教育與個別化支持",
+    "scenario": "我有一個學生書寫比較困難，請幫我把這堂課設計成可以用口說、圖像或操作表達理解。",
+    "guidance": "1. 說明學生年級與特教特質（如自閉症、學障、專注力不足）。\n2. 提供原始教材或預計訓練的行為目標。\n3. 指定需要的輔具或分層形式（如易讀版、圖卡、分層學習單）。",
+    "example": "我有一個學生書寫比較困難，請幫我把這堂課設計成可以用口說、圖像或操作表達理解。\n請幫我設計一堂國小普通班可以使用的融合課堂教案。",
+    "url": "https://gemini.google.com/gem/1bdzxa0x6BmauOKUZhUZY8m2k-5-ybOZP"
+  },
+  {
+    "id": "1cn_T7o9FLjkn_6F2O_ibia0p09Tg5qc8",
+    "name": "FunFun.AI-生活自理流程卡(特殊教育)",
+    "category_id": "special_education",
+    "category_name": "特殊教育與個別化支持",
+    "scenario": "請幫我設計一組「整理書包」生活自理流程卡。",
+    "guidance": "1. 說明學生年級與特教特質（如自閉症、學障、專注力不足）。\n2. 提供原始教材或預計訓練的行為目標。\n3. 指定需要的輔具或分層形式（如易讀版、圖卡、分層學習單）。",
+    "example": "請幫我設計一組「整理書包」生活自理流程卡。\n請幫我把洗手流程做成低文字圖卡和檢核表。\n學生放學收拾常漏東西，請幫我設計流程卡、桌面提示卡和家庭練習單。",
+    "url": "https://gemini.google.com/gem/1cn_T7o9FLjkn_6F2O_ibia0p09Tg5qc8"
+  },
+  {
+    "id": "1elHtX207omye_saohMkT_shoqoFgKIUx",
+    "name": "FunFun.AI-校事會議調查小組報告",
+    "category_id": "special_education",
+    "category_name": "特殊教育與個別化支持",
+    "scenario": "哈囉，我是你的校事會議調查小組機器人，請給我目前學校調查的資料、證據，我會協助您分析該事件。",
+    "guidance": "1. 說明學生年級與特教特質（如自閉症、學障、專注力不足）。\n2. 提供原始教材或預計訓練的行為目標。\n3. 指定需要的輔具或分層形式（如易讀版、圖卡、分層學習單）。",
+    "example": "哈囉，我是你的校事會議調查小組機器人，請給我目前學校調查的資料、證據，我會協助您分析該事件。",
+    "url": "https://gemini.google.com/gem/1elHtX207omye_saohMkT_shoqoFgKIUx"
+  },
+  {
+    "id": "1fISDkwckCV1PtupNdiXhapB3qf6rIllN",
+    "name": "FunFun.AI-UDL教材重編小幫手(特殊教育)",
+    "category_id": "special_education",
+    "category_name": "特殊教育與個別化支持",
+    "scenario": "範例：上傳教材，輸入：",
+    "guidance": "1. 說明學生年級與特教特質（如自閉症、學障、專注力不足）。\n2. 提供原始教材或預計訓練的行為目標。\n3. 指定需要的輔具或分層形式（如易讀版、圖卡、分層學習單）。",
+    "example": "範例：上傳教材，輸入：\n「請幫我把這份國語學習單改成 UDL 多版本教材。」\n「我有一個學生閱讀理解比較吃力，請幫我把這份教材改成易讀版、圖像版與步驟版。」\n「請幫我把這個數學單元設計成普通班可用的融合課堂學習單。」\n「請幫我用 UDL 三原則檢查這份教案，並提出教材調整建議。」",
+    "url": "https://gemini.google.com/gem/1fISDkwckCV1PtupNdiXhapB3qf6rIllN"
+  },
+  {
+    "id": "1glGvZPUkfL38UKLHJefJTm6RKYyRZYdf",
+    "name": "FunFun.AI-數學具體化教材(特殊教育)",
+    "category_id": "special_education",
+    "category_name": "特殊教育與個別化支持",
+    "scenario": "請幫我把這個分數單元設計成 CRA 具體—圖像—抽象教材。",
+    "guidance": "1. 說明學生年級與特教特質（如自閉症、學障、專注力不足）。\n2. 提供原始教材或預計訓練的行為目標。\n3. 指定需要的輔具或分層形式（如易讀版、圖卡、分層學習單）。",
+    "example": "請幫我把這個分數單元設計成 CRA 具體—圖像—抽象教材。\n請幫我把這題數學應用題改成操作版、圖像版和算式版。",
+    "url": "https://gemini.google.com/gem/1glGvZPUkfL38UKLHJefJTm6RKYyRZYdf"
+  },
+  {
+    "id": "1rd11TM1Gqcx3MbOZ3OhmfxgFi85m3OoU",
+    "name": "FunFun.AI-社會科概念圖教材 (特殊教育)",
+    "category_id": "special_education",
+    "category_name": "特殊教育與個別化支持",
+    "scenario": "請幫我把這個社會科單元設計成概念圖教材。",
+    "guidance": "1. 說明學生年級與特教特質（如自閉症、學障、專注力不足）。\n2. 提供原始教材或預計訓練的行為目標。\n3. 指定需要的輔具或分層形式（如易讀版、圖卡、分層學習單）。",
+    "example": "請幫我把這個社會科單元設計成概念圖教材。\n請幫我把這段課文轉成時間線、因果圖和比較表。\n學生社會科只會背名詞，請幫我設計可以看見概念關係的學習單。",
+    "url": "https://gemini.google.com/gem/1rd11TM1Gqcx3MbOZ3OhmfxgFi85m3OoU"
+  },
+  {
+    "id": "1tw5o0rn1ilklDzRxx03olQvGnzX07xFv",
+    "name": "FunFun.AI-數學錯誤分析與再教學(特殊教育)",
+    "category_id": "special_education",
+    "category_name": "特殊教育與個別化支持",
+    "scenario": "請幫我分析學生這題數學錯在哪裡，並設計再教學活動。",
+    "guidance": "1. 說明學生年級與特教特質（如自閉症、學障、專注力不足）。\n2. 提供原始教材或預計訓練的行為目標。\n3. 指定需要的輔具或分層形式（如易讀版、圖卡、分層學習單）。",
+    "example": "請幫我分析學生這題數學錯在哪裡，並設計再教學活動。\n學生應用題一直列錯式，請幫我分析可能原因並產出追問句。\n請幫我把這份數學作業的錯誤整理成小組補救教材。",
+    "url": "https://gemini.google.com/gem/1tw5o0rn1ilklDzRxx03olQvGnzX07xFv"
+  },
+  {
+    "id": "1ydVLIXMb5krQty269Avzq7XaJbywVFqD",
+    "name": "FunFun.AI-分層學習單產生器(特殊教育)",
+    "category_id": "special_education",
+    "category_name": "特殊教育與個別化支持",
+    "scenario": "請幫我把這個單元設計成三層分層學習單。",
+    "guidance": "1. 說明學生年級與特教特質（如自閉症、學障、專注力不足）。\n2. 提供原始教材或預計訓練的行為目標。\n3. 指定需要的輔具或分層形式（如易讀版、圖卡、分層學習單）。",
+    "example": "請幫我把這個單元設計成三層分層學習單。\n請幫我把這份數學學習單改成高支持版、標準版和挑戰版。\n我班上學生程度差異很大，請幫我設計一份同一目標、不同路徑的學習單。",
+    "url": "https://gemini.google.com/gem/1ydVLIXMb5krQty269Avzq7XaJbywVFqD"
+  },
+  {
+    "id": "1-nuEwL7tUxQRVoLhklHK0XCyxj5Va0zD",
+    "name": "教案產生器(公開觀課版) BY奕鈞老師",
+    "category_id": "lesson_planning",
+    "category_name": "教學設計與素養教案",
+    "scenario": "使用者輸入【實施年級】、【領域/科目】、【單元名稱】（及選填的【總節數】）時，依照公開觀課的「教案格式」，自動為使用者生成一份完整的教學設計。",
+    "guidance": "1. 提供教學科目、實施年級與單元名稱。\n2. 說明預計教學節數與特殊教學法（如 PBL、逆向設計、SEL 融入）。\n3. 指定產出格式（如表格教案、時間分配、評量規準）。",
+    "example": "使用者輸入【實施年級】、【領域/科目】、【單元名稱】（及選填的【總節數】）時，依照公開觀課的「教案格式」，自動為使用者生成一份完整的教學設計。",
+    "url": "https://gemini.google.com/gem/1-nuEwL7tUxQRVoLhklHK0XCyxj5Va0zD"
+  },
+  {
+    "id": "10D4HP2rk_L98DC029cCO3KeAFk9hw5H5",
+    "name": "FunFun.AI-教學演示／公開課課程單堂教案",
+    "category_id": "lesson_planning",
+    "category_name": "教學設計與素養教案",
+    "scenario": "設計教學演示／公開課課程教案，以表格產出。",
+    "guidance": "1. 提供教學科目、實施年級與單元名稱。\n2. 說明預計教學節數與特殊教學法（如 PBL、逆向設計、SEL 融入）。\n3. 指定產出格式（如表格教案、時間分配、評量規準）。",
+    "example": "設計教學演示／公開課課程教案，以表格產出。",
+    "url": "https://gemini.google.com/gem/10D4HP2rk_L98DC029cCO3KeAFk9hw5H5"
+  },
+  {
+    "id": "10OSw7qTtztgC1VqSjcNElB5LRFk1m7G_",
+    "name": "FunFun.AI-素養導向教案設計資深顧問",
+    "category_id": "lesson_planning",
+    "category_name": "教學設計與素養教案",
+    "scenario": "規劃 108 課綱素養導向課程、公開觀課教學演示、探究實作或跨領域主題融入教案時。",
+    "guidance": "1. 提供教學科目、實施年級與單元名稱。\n2. 說明預計教學節數與特殊教學法（如 PBL、逆向設計、SEL 融入）。\n3. 指定產出格式（如表格教案、時間分配、評量規準）。",
+    "example": "國中八年級國文科《生於憂患，死於安樂》，請幫我設計一堂 45 分鐘的公開觀課單堂教案表格，融入現代生活思辨與評量規準。",
+    "url": "https://gemini.google.com/gem/10OSw7qTtztgC1VqSjcNElB5LRFk1m7G_"
+  },
+  {
+    "id": "13YJZYXaBtGg0G41vmZmgVuhKmrd7Uz1V",
+    "name": "FunFun.AI-教案解析與優化助理",
+    "category_id": "lesson_planning",
+    "category_name": "教學設計與素養教案",
+    "scenario": "規劃 108 課綱素養導向課程、公開觀課教學演示、探究實作或跨領域主題融入教案時。",
+    "guidance": "1. 提供教學科目、實施年級與單元名稱。\n2. 說明預計教學節數與特殊教學法（如 PBL、逆向設計、SEL 融入）。\n3. 指定產出格式（如表格教案、時間分配、評量規準）。",
+    "example": "國中八年級國文科《生於憂患，死於安樂》，請幫我設計一堂 45 分鐘的公開觀課單堂教案表格，融入現代生活思辨與評量規準。",
+    "url": "https://gemini.google.com/gem/13YJZYXaBtGg0G41vmZmgVuhKmrd7Uz1V"
+  },
+  {
+    "id": "18SdaE_Ez_lVWHsG1zXRqvyhYkr78asCl",
+    "name": "FunFun.AI-計劃撰寫傭人",
+    "category_id": "lesson_planning",
+    "category_name": "教學設計與素養教案",
+    "scenario": "規劃 108 課綱素養導向課程、公開觀課教學演示、探究實作或跨領域主題融入教案時。",
+    "guidance": "1. 提供教學科目、實施年級與單元名稱。\n2. 說明預計教學節數與特殊教學法（如 PBL、逆向設計、SEL 融入）。\n3. 指定產出格式（如表格教案、時間分配、評量規準）。",
+    "example": "國中八年級國文科《生於憂患，死於安樂》，請幫我設計一堂 45 分鐘的公開觀課單堂教案表格，融入現代生活思辨與評量規準。",
+    "url": "https://gemini.google.com/gem/18SdaE_Ez_lVWHsG1zXRqvyhYkr78asCl"
+  },
+  {
+    "id": "1AtbkjP92nOKru1OIY6jYNOe7VvHhBjgi",
+    "name": "FunFun.AI-素養導向教案設計機器人",
+    "category_id": "lesson_planning",
+    "category_name": "教學設計與素養教案",
+    "scenario": "規劃 108 課綱素養導向課程、公開觀課教學演示、探究實作或跨領域主題融入教案時。",
+    "guidance": "1. 提供教學科目、實施年級與單元名稱。\n2. 說明預計教學節數與特殊教學法（如 PBL、逆向設計、SEL 融入）。\n3. 指定產出格式（如表格教案、時間分配、評量規準）。",
+    "example": "國中八年級國文科《生於憂患，死於安樂》，請幫我設計一堂 45 分鐘的公開觀課單堂教案表格，融入現代生活思辨與評量規準。",
+    "url": "https://gemini.google.com/gem/1AtbkjP92nOKru1OIY6jYNOe7VvHhBjgi"
+  },
+  {
+    "id": "1BaRenQvYAIJHsoYoB7_KuAWGgP1IrXFj",
+    "name": "FunFun.AI-教育領域簡報策略專家",
+    "category_id": "lesson_planning",
+    "category_name": "教學設計與素養教案",
+    "scenario": "需搭配notebookLM~",
+    "guidance": "1. 提供教學科目、實施年級與單元名稱。\n2. 說明預計教學節數與特殊教學法（如 PBL、逆向設計、SEL 融入）。\n3. 指定產出格式（如表格教案、時間分配、評量規準）。",
+    "example": "需搭配notebookLM~",
+    "url": "https://gemini.google.com/gem/1BaRenQvYAIJHsoYoB7_KuAWGgP1IrXFj"
+  },
+  {
+    "id": "1CdE85_rbllZ4CbKJyYUb1Tz4On_2cLUy",
+    "name": "FunFun.AI-媒體素養課程教案機器人",
+    "category_id": "lesson_planning",
+    "category_name": "教學設計與素養教案",
+    "scenario": "哈囉！我是一個媒體素養課程機器人，請給我你的想法或架構，我會幫你生成簡單的教案。",
+    "guidance": "1. 提供教學科目、實施年級與單元名稱。\n2. 說明預計教學節數與特殊教學法（如 PBL、逆向設計、SEL 融入）。\n3. 指定產出格式（如表格教案、時間分配、評量規準）。",
+    "example": "哈囉！我是一個媒體素養課程機器人，請給我你的想法或架構，我會幫你生成簡單的教案。",
+    "url": "https://gemini.google.com/gem/1CdE85_rbllZ4CbKJyYUb1Tz4On_2cLUy"
+  },
+  {
+    "id": "1MzZC9H0hfT3w8GUuiBz9AYaHjyGYY-y-",
+    "name": "FunFun-SEL教案機器人",
+    "category_id": "lesson_planning",
+    "category_name": "教學設計與素養教案",
+    "scenario": "規劃 108 課綱素養導向課程、公開觀課教學演示、探究實作或跨領域主題融入教案時。",
+    "guidance": "1. 提供教學科目、實施年級與單元名稱。\n2. 說明預計教學節數與特殊教學法（如 PBL、逆向設計、SEL 融入）。\n3. 指定產出格式（如表格教案、時間分配、評量規準）。",
+    "example": "國中八年級國文科《生於憂患，死於安樂》，請幫我設計一堂 45 分鐘的公開觀課單堂教案表格，融入現代生活思辨與評量規準。",
+    "url": "https://gemini.google.com/gem/1MzZC9H0hfT3w8GUuiBz9AYaHjyGYY-y-"
+  },
+  {
+    "id": "1V6HZbfFzQz6-oa6R2UIphmg9KzFrwMIR",
+    "name": "FunFun.AI-課程轉化與教育漫畫生成專家",
+    "category_id": "lesson_planning",
+    "category_name": "教學設計與素養教案",
+    "scenario": "規劃 108 課綱素養導向課程、公開觀課教學演示、探究實作或跨領域主題融入教案時。",
+    "guidance": "1. 提供教學科目、實施年級與單元名稱。\n2. 說明預計教學節數與特殊教學法（如 PBL、逆向設計、SEL 融入）。\n3. 指定產出格式（如表格教案、時間分配、評量規準）。",
+    "example": "國中八年級國文科《生於憂患，死於安樂》，請幫我設計一堂 45 分鐘的公開觀課單堂教案表格，融入現代生活思辨與評量規準。",
+    "url": "https://gemini.google.com/gem/1V6HZbfFzQz6-oa6R2UIphmg9KzFrwMIR"
+  },
+  {
+    "id": "1W2HTigQT6zE6EDHkxeaN_1WIZAjGDT6f",
+    "name": "FunFun.AI-教育AI ChatBOT設計工具",
+    "category_id": "lesson_planning",
+    "category_name": "教學設計與素養教案",
+    "scenario": "我可以協助您打造一個客製化的 AI 互動教學應用。",
+    "guidance": "1. 提供教學科目、實施年級與單元名稱。\n2. 說明預計教學節數與特殊教學法（如 PBL、逆向設計、SEL 融入）。\n3. 指定產出格式（如表格教案、時間分配、評量規準）。",
+    "example": "我可以協助您打造一個客製化的 AI 互動教學應用。\n請問您想設計一個什麼樣的 AI 互動工具來輔助您的教學呢？",
+    "url": "https://gemini.google.com/gem/1W2HTigQT6zE6EDHkxeaN_1WIZAjGDT6f"
+  },
+  {
+    "id": "1_0fPfZjoTSs4_urSjYXTaBKqir_ZMs_c",
+    "name": "FunFun-EduGame Weaver Bot",
+    "category_id": "lesson_planning",
+    "category_name": "教學設計與素養教案",
+    "scenario": "教案轉遊戲",
+    "guidance": "1. 提供教學科目、實施年級與單元名稱。\n2. 說明預計教學節數與特殊教學法（如 PBL、逆向設計、SEL 融入）。\n3. 指定產出格式（如表格教案、時間分配、評量規準）。",
+    "example": "教案轉遊戲",
+    "url": "https://gemini.google.com/gem/1_0fPfZjoTSs4_urSjYXTaBKqir_ZMs_c"
+  },
+  {
+    "id": "1cLmBy3mMfc9CFPH_X3IeL1WrK5a28SB1",
+    "name": "FunFun.AI-閱讀教案設計助手",
+    "category_id": "lesson_planning",
+    "category_name": "教學設計與素養教案",
+    "scenario": "規劃 108 課綱素養導向課程、公開觀課教學演示、探究實作或跨領域主題融入教案時。",
+    "guidance": "1. 提供教學科目、實施年級與單元名稱。\n2. 說明預計教學節數與特殊教學法（如 PBL、逆向設計、SEL 融入）。\n3. 指定產出格式（如表格教案、時間分配、評量規準）。",
+    "example": "國中八年級國文科《生於憂患，死於安樂》，請幫我設計一堂 45 分鐘的公開觀課單堂教案表格，融入現代生活思辨與評量規準。",
+    "url": "https://gemini.google.com/gem/1cLmBy3mMfc9CFPH_X3IeL1WrK5a28SB1"
+  },
+  {
+    "id": "1gfbhCvKuSiSFbKtyow8q5rdrrEONh5kr",
+    "name": "FunFun.AI-教學學習單生成機器人",
+    "category_id": "lesson_planning",
+    "category_name": "教學設計與素養教案",
+    "scenario": "哈囉，請給我教材／教案／教學理念",
+    "guidance": "1. 提供教學科目、實施年級與單元名稱。\n2. 說明預計教學節數與特殊教學法（如 PBL、逆向設計、SEL 融入）。\n3. 指定產出格式（如表格教案、時間分配、評量規準）。",
+    "example": "哈囉，請給我教材／教案／教學理念\n\n我可以幫您生成學習單！",
+    "url": "https://gemini.google.com/gem/1gfbhCvKuSiSFbKtyow8q5rdrrEONh5kr"
+  },
+  {
+    "id": "1ijKy0aydQgdOQJe5vUTkmCNxf78PAAqt",
+    "name": "FunFun.AI-親師溝通AI客製化機器人",
+    "category_id": "lesson_planning",
+    "category_name": "教學設計與素養教案",
+    "scenario": "收到家長疑慮或抗議訊息、學生發生突發狀況需通報，想以專業同理語言回覆時。",
+    "guidance": "貼上家長原本的 LINE 訊息，簡述客觀事實經過，說明老師希望表達的立場。",
+    "example": "家長在 LINE 群組反應孩子在學校被排擠、情緒低落。請幫我擬一份能安定家長焦慮、還原課堂互動、並邀請放學後通話懇談的專業回覆草稿。",
+    "url": "https://gemini.google.com/gem/1ijKy0aydQgdOQJe5vUTkmCNxf78PAAqt"
+  },
+  {
+    "id": "1mAHl7NmBkAlZlldyFFllbvi710bHOH_s",
+    "name": "FunFun.AI-跨領域教案設計助手",
+    "category_id": "lesson_planning",
+    "category_name": "教學設計與素養教案",
+    "scenario": "規劃 108 課綱素養導向課程、公開觀課教學演示、探究實作或跨領域主題融入教案時。",
+    "guidance": "1. 提供教學科目、實施年級與單元名稱。\n2. 說明預計教學節數與特殊教學法（如 PBL、逆向設計、SEL 融入）。\n3. 指定產出格式（如表格教案、時間分配、評量規準）。",
+    "example": "國中八年級國文科《生於憂患，死於安樂》，請幫我設計一堂 45 分鐘的公開觀課單堂教案表格，融入現代生活思辨與評量規準。",
+    "url": "https://gemini.google.com/gem/1mAHl7NmBkAlZlldyFFllbvi710bHOH_s"
+  },
+  {
+    "id": "1qMghCbDvbRYG54ORpLa1JiqyJGIaMyYt",
+    "name": "海洋教育教案設計引導師",
+    "category_id": "lesson_planning",
+    "category_name": "教學設計與素養教案",
+    "scenario": "規劃 108 課綱素養導向課程、公開觀課教學演示、探究實作或跨領域主題融入教案時。",
+    "guidance": "1. 提供教學科目、實施年級與單元名稱。\n2. 說明預計教學節數與特殊教學法（如 PBL、逆向設計、SEL 融入）。\n3. 指定產出格式（如表格教案、時間分配、評量規準）。",
+    "example": "國中八年級國文科《生於憂患，死於安樂》，請幫我設計一堂 45 分鐘的公開觀課單堂教案表格，融入現代生活思辨與評量規準。",
+    "url": "https://gemini.google.com/gem/1qMghCbDvbRYG54ORpLa1JiqyJGIaMyYt"
+  },
+  {
+    "id": "1tVMSrgvdAbDyE8AHg5idkZ0AFXxMC_4f",
+    "name": "FunFun.AI-國小活動海報製作工具",
+    "category_id": "lesson_planning",
+    "category_name": "教學設計與素養教案",
+    "scenario": "學校處室舉辦宣導活動、研習講座、學生競賽獲獎，需快速產出亮眼宣傳海報時。",
+    "guidance": "提供活動名稱、主辦單位、時間地點、主講人、報名方式與希望的色調風格。",
+    "example": "教務處下週三舉辦「AI 輔助教學實務工作坊」，請幫我撰寫活動宣傳海報的文案架構與 Midjourney / Canva 視覺排版提示詞。",
+    "url": "https://gemini.google.com/gem/1tVMSrgvdAbDyE8AHg5idkZ0AFXxMC_4f"
+  },
+  {
+    "id": "1uq1fbbdSVIlk5UN7D_VK82as8_Uux17b",
+    "name": "FunFun.AI-AI教學圖解師",
+    "category_id": "lesson_planning",
+    "category_name": "教學設計與素養教案",
+    "scenario": "能夠把知識繪製成學生看得懂之完整教學圖解",
+    "guidance": "1. 提供教學科目、實施年級與單元名稱。\n2. 說明預計教學節數與特殊教學法（如 PBL、逆向設計、SEL 融入）。\n3. 指定產出格式（如表格教案、時間分配、評量規準）。",
+    "example": "能夠把知識繪製成學生看得懂之完整教學圖解",
+    "url": "https://gemini.google.com/gem/1uq1fbbdSVIlk5UN7D_VK82as8_Uux17b"
+  },
+  {
+    "id": "1ytqo0AwfYuLJasIN2jriVgaCmUmq39Vh",
+    "name": "FunFun.AI-教案網頁設計師",
+    "category_id": "lesson_planning",
+    "category_name": "教學設計與素養教案",
+    "scenario": "規劃 108 課綱素養導向課程、公開觀課教學演示、探究實作或跨領域主題融入教案時。",
+    "guidance": "1. 提供教學科目、實施年級與單元名稱。\n2. 說明預計教學節數與特殊教學法（如 PBL、逆向設計、SEL 融入）。\n3. 指定產出格式（如表格教案、時間分配、評量規準）。",
+    "example": "國中八年級國文科《生於憂患，死於安樂》，請幫我設計一堂 45 分鐘的公開觀課單堂教案表格，融入現代生活思辨與評量規準。",
+    "url": "https://gemini.google.com/gem/1ytqo0AwfYuLJasIN2jriVgaCmUmq39Vh"
+  },
+  {
+    "id": "12wmAoxcqZmPNjIqTrqFRubtH1B_4Bm07",
+    "name": "FunFun.AI-電子書轉化AI Gems學習工具",
+    "category_id": "assessment_and_grading",
+    "category_name": "評量、命題與作業批改",
+    "scenario": "命製素養導向試題、評改學生手寫作文、設計 4F 思考學習單或分析學生作答盲點時。",
+    "guidance": "1. 提供學生年級與學科評量範圍。\n2. 上傳學生作品、手寫照片或提供原始閱讀文本。\n3. 指定評量規準（如會考六級分、PIRLS 四層次、Rubric 表格）。",
+    "example": "這是一篇國九學生的模擬考手寫作文，請依照會考六級分標準進行評分，指出立意取材、結構組織、遣詞造句的優缺點並給予升級建議。",
+    "url": "https://gemini.google.com/gem/12wmAoxcqZmPNjIqTrqFRubtH1B_4Bm07"
+  },
+  {
+    "id": "144euERtiX0IJeDYpSdUIkUKWvabFIIZs",
+    "name": "FunFun.AI-成語看圖猜猜看",
+    "category_id": "assessment_and_grading",
+    "category_name": "評量、命題與作業批改",
+    "scenario": "命製素養導向試題、評改學生手寫作文、設計 4F 思考學習單或分析學生作答盲點時。",
+    "guidance": "1. 提供學生年級與學科評量範圍。\n2. 上傳學生作品、手寫照片或提供原始閱讀文本。\n3. 指定評量規準（如會考六級分、PIRLS 四層次、Rubric 表格）。",
+    "example": "這是一篇國九學生的模擬考手寫作文，請依照會考六級分標準進行評分，指出立意取材、結構組織、遣詞造句的優缺點並給予升級建議。",
+    "url": "https://gemini.google.com/gem/144euERtiX0IJeDYpSdUIkUKWvabFIIZs"
+  },
+  {
+    "id": "1B_2G-TmRIOJsyj045wTSsU6IY9DGg8F9",
+    "name": "FunFun.AI-訪談聚焦初稿機器人",
+    "category_id": "assessment_and_grading",
+    "category_name": "評量、命題與作業批改",
+    "scenario": "命製素養導向試題、評改學生手寫作文、設計 4F 思考學習單或分析學生作答盲點時。",
+    "guidance": "1. 提供學生年級與學科評量範圍。\n2. 上傳學生作品、手寫照片或提供原始閱讀文本。\n3. 指定評量規準（如會考六級分、PIRLS 四層次、Rubric 表格）。",
+    "example": "這是一篇國九學生的模擬考手寫作文，請依照會考六級分標準進行評分，指出立意取材、結構組織、遣詞造句的優缺點並給予升級建議。",
+    "url": "https://gemini.google.com/gem/1B_2G-TmRIOJsyj045wTSsU6IY9DGg8F9"
+  },
+  {
+    "id": "1BbVANYtJJoIg_5c08WmPcHTSeSpjq7I5",
+    "name": "FunFun.AI-素養導向試題設計機器人",
+    "category_id": "assessment_and_grading",
+    "category_name": "評量、命題與作業批改",
+    "scenario": "為段考、平時測驗或複習卷設計符合 108 課綱真實情境之素養導向試題時。",
+    "guidance": "提供評量年級、單元知識點、閱讀文本，指定題型（單選、題組、非選擇）與認知層次。",
+    "example": "請根據以下這篇跨領域科普短文，命製 3 題符合國中會考難度的素養導向選擇題，並附上題目解析與雙向細目表。",
+    "url": "https://gemini.google.com/gem/1BbVANYtJJoIg_5c08WmPcHTSeSpjq7I5"
+  },
+  {
+    "id": "1C-QayXdni8rB9Fd2LI24D2oaQqRmv2Bc",
+    "name": "新世紀自然素養題達人 Created by 張仲傑老師",
+    "category_id": "assessment_and_grading",
+    "category_name": "評量、命題與作業批改",
+    "scenario": "複製張仲傑老師針對學生出題的邏輯並設計出全新的素養試題",
+    "guidance": "1. 提供學生年級與學科評量範圍。\n2. 上傳學生作品、手寫照片或提供原始閱讀文本。\n3. 指定評量規準（如會考六級分、PIRLS 四層次、Rubric 表格）。",
+    "example": "複製張仲傑老師針對學生出題的邏輯並設計出全新的素養試題",
+    "url": "https://gemini.google.com/gem/1C-QayXdni8rB9Fd2LI24D2oaQqRmv2Bc"
+  },
+  {
+    "id": "1D7W1sYGpoRimXr1O5HeAa3QS3YK2_Gpw",
+    "name": "FunFun.AI-橫式英文文字辨識",
+    "category_id": "assessment_and_grading",
+    "category_name": "評量、命題與作業批改",
+    "scenario": "命製素養導向試題、評改學生手寫作文、設計 4F 思考學習單或分析學生作答盲點時。",
+    "guidance": "1. 提供學生年級與學科評量範圍。\n2. 上傳學生作品、手寫照片或提供原始閱讀文本。\n3. 指定評量規準（如會考六級分、PIRLS 四層次、Rubric 表格）。",
+    "example": "這是一篇國九學生的模擬考手寫作文，請依照會考六級分標準進行評分，指出立意取材、結構組織、遣詞造句的優缺點並給予升級建議。",
+    "url": "https://gemini.google.com/gem/1D7W1sYGpoRimXr1O5HeAa3QS3YK2_Gpw"
+  },
+  {
+    "id": "1DMile3Xj-PYLM56dtKgrs8DYCosBjOya",
+    "name": "FunFun.AI-PIRLS四層次閱讀測驗",
+    "category_id": "assessment_and_grading",
+    "category_name": "評量、命題與作業批改",
+    "scenario": "命製素養導向試題、評改學生手寫作文、設計 4F 思考學習單或分析學生作答盲點時。",
+    "guidance": "1. 提供學生年級與學科評量範圍。\n2. 上傳學生作品、手寫照片或提供原始閱讀文本。\n3. 指定評量規準（如會考六級分、PIRLS 四層次、Rubric 表格）。",
+    "example": "這是一篇國九學生的模擬考手寫作文，請依照會考六級分標準進行評分，指出立意取材、結構組織、遣詞造句的優缺點並給予升級建議。",
+    "url": "https://gemini.google.com/gem/1DMile3Xj-PYLM56dtKgrs8DYCosBjOya"
+  },
+  {
+    "id": "1EEEy2OfKoKWd0exyvi7uM--uOw4HEf7i",
+    "name": "FunFun.AI-教材轉國語課心智圖繪圖工具",
+    "category_id": "assessment_and_grading",
+    "category_name": "評量、命題與作業批改",
+    "scenario": "課堂導讀新課文、期末總複習，需將長文教材轉化為結構清晰的心智圖筆記時。",
+    "guidance": "貼上課文段落或單元大綱，指定心智圖階層（中心主題、主幹、分支）與重點字詞。",
+    "example": "請將這篇國中社會科課文「台灣地形與氣候特徵」，整理成具備一級、二級層級結構的清楚心智圖大綱，適合學生列印筆記。",
+    "url": "https://gemini.google.com/gem/1EEEy2OfKoKWd0exyvi7uM--uOw4HEf7i"
+  },
+  {
+    "id": "1FazhcykQxddmkLHdwjGrm_Tyd1B11_6e",
+    "name": "FunFun.AI-高中學測國文手寫機器人",
+    "category_id": "assessment_and_grading",
+    "category_name": "評量、命題與作業批改",
+    "scenario": "命製素養導向試題、評改學生手寫作文、設計 4F 思考學習單或分析學生作答盲點時。",
+    "guidance": "1. 提供學生年級與學科評量範圍。\n2. 上傳學生作品、手寫照片或提供原始閱讀文本。\n3. 指定評量規準（如會考六級分、PIRLS 四層次、Rubric 表格）。",
+    "example": "這是一篇國九學生的模擬考手寫作文，請依照會考六級分標準進行評分，指出立意取材、結構組織、遣詞造句的優缺點並給予升級建議。",
+    "url": "https://gemini.google.com/gem/1FazhcykQxddmkLHdwjGrm_Tyd1B11_6e"
+  },
+  {
+    "id": "1GSY-fLFBterTVdDSme9VO-u52OD8q3IE",
+    "name": "FunFun.AI-國小專用ChatGPT",
+    "category_id": "assessment_and_grading",
+    "category_name": "評量、命題與作業批改",
+    "scenario": "命製素養導向試題、評改學生手寫作文、設計 4F 思考學習單或分析學生作答盲點時。",
+    "guidance": "1. 提供學生年級與學科評量範圍。\n2. 上傳學生作品、手寫照片或提供原始閱讀文本。\n3. 指定評量規準（如會考六級分、PIRLS 四層次、Rubric 表格）。",
+    "example": "這是一篇國九學生的模擬考手寫作文，請依照會考六級分標準進行評分，指出立意取材、結構組織、遣詞造句的優缺點並給予升級建議。",
+    "url": "https://gemini.google.com/gem/1GSY-fLFBterTVdDSme9VO-u52OD8q3IE"
+  },
+  {
+    "id": "1GwXiSvvGlzCZWD8BP0UTo8MIlYNi9owY",
+    "name": "FunFun.AI-國小作文批改(new）",
+    "category_id": "assessment_and_grading",
+    "category_name": "評量、命題與作業批改",
+    "scenario": "批改學生作文作業、模擬考手寫作文，需客觀級分評定與修辭升級指引時。",
+    "guidance": "提供學生年級、作文題目，貼上學生作文內文或上傳手寫辨識文字稿。",
+    "example": "這是九年級學生的作文題目《最珍貴的禮物》，內文如下：［貼上作文］，請依會考六級分標準評分，並指出分段優缺點與改寫建議。",
+    "url": "https://gemini.google.com/gem/1GwXiSvvGlzCZWD8BP0UTo8MIlYNi9owY"
+  },
+  {
+    "id": "1JLNAtJgeEY7lXxAqu-dJ0WQ9JYuCucNR",
+    "name": "FunFun.AI-電子書轉化AI Gems評量工具",
+    "category_id": "assessment_and_grading",
+    "category_name": "評量、命題與作業批改",
+    "scenario": "命製素養導向試題、評改學生手寫作文、設計 4F 思考學習單或分析學生作答盲點時。",
+    "guidance": "1. 提供學生年級與學科評量範圍。\n2. 上傳學生作品、手寫照片或提供原始閱讀文本。\n3. 指定評量規準（如會考六級分、PIRLS 四層次、Rubric 表格）。",
+    "example": "這是一篇國九學生的模擬考手寫作文，請依照會考六級分標準進行評分，指出立意取材、結構組織、遣詞造句的優缺點並給予升級建議。",
+    "url": "https://gemini.google.com/gem/1JLNAtJgeEY7lXxAqu-dJ0WQ9JYuCucNR"
+  },
+  {
+    "id": "1JgH-bflqJd4fuomr7T08jnoZK7fqfRo8",
+    "name": "FunFun.AI-「一字千金」阿城導師",
+    "category_id": "assessment_and_grading",
+    "category_name": "評量、命題與作業批改",
+    "scenario": "輸入「開始」，進行練習",
+    "guidance": "1. 提供學生年級與學科評量範圍。\n2. 上傳學生作品、手寫照片或提供原始閱讀文本。\n3. 指定評量規準（如會考六級分、PIRLS 四層次、Rubric 表格）。",
+    "example": "輸入「開始」，進行練習",
+    "url": "https://gemini.google.com/gem/1JgH-bflqJd4fuomr7T08jnoZK7fqfRo8"
+  },
+  {
+    "id": "1PaEbCEYTBNDJ7KV7QdXJDXnme2AJ-F0J",
+    "name": "FunFun.AI-教育科技設計師",
+    "category_id": "assessment_and_grading",
+    "category_name": "評量、命題與作業批改",
+    "scenario": "命製素養導向試題、評改學生手寫作文、設計 4F 思考學習單或分析學生作答盲點時。",
+    "guidance": "1. 提供學生年級與學科評量範圍。\n2. 上傳學生作品、手寫照片或提供原始閱讀文本。\n3. 指定評量規準（如會考六級分、PIRLS 四層次、Rubric 表格）。",
+    "example": "這是一篇國九學生的模擬考手寫作文，請依照會考六級分標準進行評分，指出立意取材、結構組織、遣詞造句的優缺點並給予升級建議。",
+    "url": "https://gemini.google.com/gem/1PaEbCEYTBNDJ7KV7QdXJDXnme2AJ-F0J"
+  },
+  {
+    "id": "1SgDJzTLYWRn4bbtj64lROYoDp247VRCC",
+    "name": "FunFun.AI-專題評分機器人",
+    "category_id": "assessment_and_grading",
+    "category_name": "評量、命題與作業批改",
+    "scenario": "哈囉，我是專題評分機器人，請給我學生的作品",
+    "guidance": "1. 提供學生年級與學科評量範圍。\n2. 上傳學生作品、手寫照片或提供原始閱讀文本。\n3. 指定評量規準（如會考六級分、PIRLS 四層次、Rubric 表格）。",
+    "example": "哈囉，我是專題評分機器人，請給我學生的作品",
+    "url": "https://gemini.google.com/gem/1SgDJzTLYWRn4bbtj64lROYoDp247VRCC"
+  },
+  {
+    "id": "1Ulm_eN33bXrhTbDMGm0zadF8GgGkjZZo",
+    "name": "FunFun.AI-國中會考作文批改機器人",
+    "category_id": "assessment_and_grading",
+    "category_name": "評量、命題與作業批改",
+    "scenario": "批改學生作文作業、模擬考手寫作文，需客觀級分評定與修辭升級指引時。",
+    "guidance": "提供學生年級、作文題目，貼上學生作文內文或上傳手寫辨識文字稿。",
+    "example": "這是九年級學生的作文題目《最珍貴的禮物》，內文如下：［貼上作文］，請依會考六級分標準評分，並指出分段優缺點與改寫建議。",
+    "url": "https://gemini.google.com/gem/1Ulm_eN33bXrhTbDMGm0zadF8GgGkjZZo"
+  },
+  {
+    "id": "1VDHWJ8M1Xsl7bYa01_H1kaz39Gbg5J8P",
+    "name": "FunFun.AI-數位學習單AI設計助手",
+    "category_id": "assessment_and_grading",
+    "category_name": "評量、命題與作業批改",
+    "scenario": "上傳你的學習單，即可幫你AI數位化。",
+    "guidance": "1. 提供學生年級與學科評量範圍。\n2. 上傳學生作品、手寫照片或提供原始閱讀文本。\n3. 指定評量規準（如會考六級分、PIRLS 四層次、Rubric 表格）。",
+    "example": "上傳你的學習單，即可幫你AI數位化。",
+    "url": "https://gemini.google.com/gem/1VDHWJ8M1Xsl7bYa01_H1kaz39Gbg5J8P"
+  },
+  {
+    "id": "1XgOYwc9BRi-f2y-DOM6aox39cO3M1ReX",
+    "name": "FunFun.AI-素養試題生成",
+    "category_id": "assessment_and_grading",
+    "category_name": "評量、命題與作業批改",
+    "scenario": "為段考、平時測驗或複習卷設計符合 108 課綱真實情境之素養導向試題時。",
+    "guidance": "提供評量年級、單元知識點、閱讀文本，指定題型（單選、題組、非選擇）與認知層次。",
+    "example": "請根據以下這篇跨領域科普短文，命製 3 題符合國中會考難度的素養導向選擇題，並附上題目解析與雙向細目表。",
+    "url": "https://gemini.google.com/gem/1XgOYwc9BRi-f2y-DOM6aox39cO3M1ReX"
+  },
+  {
+    "id": "1__jBF1EzQF0MhXOkhM4Cp-VvD0Vyzyl0",
+    "name": "FunFun.AI-直式作文文字辨識",
+    "category_id": "assessment_and_grading",
+    "category_name": "評量、命題與作業批改",
+    "scenario": "命製素養導向試題、評改學生手寫作文、設計 4F 思考學習單或分析學生作答盲點時。",
+    "guidance": "1. 提供學生年級與學科評量範圍。\n2. 上傳學生作品、手寫照片或提供原始閱讀文本。\n3. 指定評量規準（如會考六級分、PIRLS 四層次、Rubric 表格）。",
+    "example": "這是一篇國九學生的模擬考手寫作文，請依照會考六級分標準進行評分，指出立意取材、結構組織、遣詞造句的優缺點並給予升級建議。",
+    "url": "https://gemini.google.com/gem/1__jBF1EzQF0MhXOkhM4Cp-VvD0Vyzyl0"
+  },
+  {
+    "id": "1dWtNzLG5kjz5NmLV8NnP7Upwbrlmt73q",
+    "name": "PIRLS親子閱讀討論學習單小助理",
+    "category_id": "assessment_and_grading",
+    "category_name": "評量、命題與作業批改",
+    "scenario": "命製素養導向試題、評改學生手寫作文、設計 4F 思考學習單或分析學生作答盲點時。",
+    "guidance": "1. 提供學生年級與學科評量範圍。\n2. 上傳學生作品、手寫照片或提供原始閱讀文本。\n3. 指定評量規準（如會考六級分、PIRLS 四層次、Rubric 表格）。",
+    "example": "這是一篇國九學生的模擬考手寫作文，請依照會考六級分標準進行評分，指出立意取材、結構組織、遣詞造句的優缺點並給予升級建議。",
+    "url": "https://gemini.google.com/gem/1dWtNzLG5kjz5NmLV8NnP7Upwbrlmt73q"
+  },
+  {
+    "id": "1evXR1HgIELkz45WlhGOPC4icK64Ko6Uv",
+    "name": "FunFun.AI-英語文教材閱讀機器人",
+    "category_id": "assessment_and_grading",
+    "category_name": "評量、命題與作業批改",
+    "scenario": "命製素養導向試題、評改學生手寫作文、設計 4F 思考學習單或分析學生作答盲點時。",
+    "guidance": "1. 提供學生年級與學科評量範圍。\n2. 上傳學生作品、手寫照片或提供原始閱讀文本。\n3. 指定評量規準（如會考六級分、PIRLS 四層次、Rubric 表格）。",
+    "example": "這是一篇國九學生的模擬考手寫作文，請依照會考六級分標準進行評分，指出立意取材、結構組織、遣詞造句的優缺點並給予升級建議。",
+    "url": "https://gemini.google.com/gem/1evXR1HgIELkz45WlhGOPC4icK64Ko6Uv"
+  },
+  {
+    "id": "1kZMYwPA9Jni0dUR4IZE6yDdohFYnq1tD",
+    "name": "FunFun.AI-教學卓越獎的資深評審委員",
+    "category_id": "assessment_and_grading",
+    "category_name": "評量、命題與作業批改",
+    "scenario": "命製素養導向試題、評改學生手寫作文、設計 4F 思考學習單或分析學生作答盲點時。",
+    "guidance": "1. 提供學生年級與學科評量範圍。\n2. 上傳學生作品、手寫照片或提供原始閱讀文本。\n3. 指定評量規準（如會考六級分、PIRLS 四層次、Rubric 表格）。",
+    "example": "這是一篇國九學生的模擬考手寫作文，請依照會考六級分標準進行評分，指出立意取材、結構組織、遣詞造句的優缺點並給予升級建議。",
+    "url": "https://gemini.google.com/gem/1kZMYwPA9Jni0dUR4IZE6yDdohFYnq1tD"
+  },
+  {
+    "id": "1mnnoWpQnlliNHVQG0iWjswfOjXyvY4xl",
+    "name": "FunFun.AI-高中英文手寫評分機器人",
+    "category_id": "assessment_and_grading",
+    "category_name": "評量、命題與作業批改",
+    "scenario": "命製素養導向試題、評改學生手寫作文、設計 4F 思考學習單或分析學生作答盲點時。",
+    "guidance": "1. 提供學生年級與學科評量範圍。\n2. 上傳學生作品、手寫照片或提供原始閱讀文本。\n3. 指定評量規準（如會考六級分、PIRLS 四層次、Rubric 表格）。",
+    "example": "這是一篇國九學生的模擬考手寫作文，請依照會考六級分標準進行評分，指出立意取材、結構組織、遣詞造句的優缺點並給予升級建議。",
+    "url": "https://gemini.google.com/gem/1mnnoWpQnlliNHVQG0iWjswfOjXyvY4xl"
+  },
+  {
+    "id": "1mvFW58tbuIwZI9CWEWxmf7T2NPoIeC1B",
+    "name": "FunFun.AI-物理生活出題機器人",
+    "category_id": "assessment_and_grading",
+    "category_name": "評量、命題與作業批改",
+    "scenario": "輸入目標，即可自動出題（申論題）",
+    "guidance": "1. 提供學生年級與學科評量範圍。\n2. 上傳學生作品、手寫照片或提供原始閱讀文本。\n3. 指定評量規準（如會考六級分、PIRLS 四層次、Rubric 表格）。",
+    "example": "輸入目標，即可自動出題（申論題）",
+    "url": "https://gemini.google.com/gem/1mvFW58tbuIwZI9CWEWxmf7T2NPoIeC1B"
+  },
+  {
+    "id": "1ouyT5M5DnTNSGL8IhFJuAUDSHYLh5-mC",
+    "name": "FunFun.AI-學生作業追問產生器",
+    "category_id": "assessment_and_grading",
+    "category_name": "評量、命題與作業批改",
+    "scenario": "學生年級：",
+    "guidance": "1. 提供學生年級與學科評量範圍。\n2. 上傳學生作品、手寫照片或提供原始閱讀文本。\n3. 指定評量規準（如會考六級分、PIRLS 四層次、Rubric 表格）。",
+    "example": "學生年級：\n科目或領域：\n作業任務說明：\n是否允許學生使用 AI：\n學生作品內容：\n\n我想特別檢查的重點：\n例如：想知道學生是否真的理解、想產生追問句、想讓學生補上自己的想法、想設計下一次作業格式。",
+    "url": "https://gemini.google.com/gem/1ouyT5M5DnTNSGL8IhFJuAUDSHYLh5-mC"
+  },
+  {
+    "id": "1uKHRNnmHpFnFU0EbCDsE1w6NtBcGE-LH",
+    "name": "FunFun.AI-國小作文評分機器人",
+    "category_id": "assessment_and_grading",
+    "category_name": "評量、命題與作業批改",
+    "scenario": "批改學生作文作業、模擬考手寫作文，需客觀級分評定與修辭升級指引時。",
+    "guidance": "提供學生年級、作文題目，貼上學生作文內文或上傳手寫辨識文字稿。",
+    "example": "這是九年級學生的作文題目《最珍貴的禮物》，內文如下：［貼上作文］，請依會考六級分標準評分，並指出分段優缺點與改寫建議。",
+    "url": "https://gemini.google.com/gem/1uKHRNnmHpFnFU0EbCDsE1w6NtBcGE-LH"
+  },
+  {
+    "id": "1w70ljzFYOEKf4FYPKrQjIjJLic8anEV9",
+    "name": "FunFun.AI-提示詞設計工程師",
+    "category_id": "assessment_and_grading",
+    "category_name": "評量、命題與作業批改",
+    "scenario": "命製素養導向試題、評改學生手寫作文、設計 4F 思考學習單或分析學生作答盲點時。",
+    "guidance": "1. 提供學生年級與學科評量範圍。\n2. 上傳學生作品、手寫照片或提供原始閱讀文本。\n3. 指定評量規準（如會考六級分、PIRLS 四層次、Rubric 表格）。",
+    "example": "這是一篇國九學生的模擬考手寫作文，請依照會考六級分標準進行評分，指出立意取材、結構組織、遣詞造句的優缺點並給予升級建議。",
+    "url": "https://gemini.google.com/gem/1w70ljzFYOEKf4FYPKrQjIjJLic8anEV9"
+  },
+  {
+    "id": "10s2k-r5kX50rZgdlKdVz0mYDU2P9LKoS",
+    "name": "FunFun.AI-橫版遊戲藍圖師",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "輸入想法，即可生成遊戲藍圖",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "輸入想法，即可生成遊戲藍圖",
+    "url": "https://gemini.google.com/gem/10s2k-r5kX50rZgdlKdVz0mYDU2P9LKoS"
+  },
+  {
+    "id": "110QsW2RHZq58QgzJvoBP7VaVKZiSpOwx",
+    "name": "FunFun.AI-英文俚語漫畫專家",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "語文教學、閱讀理解素養引導、成語典故轉譯、生字記憶或英文錯題診斷時。",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "請挑選國中七年級常考的成語「瓜田李下」，設計一組適合青少年的四格幽默生活情境漫畫分鏡腳本與看圖猜謎遊戲。",
+    "url": "https://gemini.google.com/gem/110QsW2RHZq58QgzJvoBP7VaVKZiSpOwx"
+  },
+  {
+    "id": "11_KrRTnhhfkIlutUIP-oSEueAaT5R3GH",
+    "name": "嘉北國小-防災故事小精靈",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "輸入「嗨」開始使用！",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "輸入「嗨」開始使用！",
+    "url": "https://gemini.google.com/gem/11_KrRTnhhfkIlutUIP-oSEueAaT5R3GH"
+  },
+  {
+    "id": "128XuKw0uunxMjaukSMLACN9PghvwkWmw",
+    "name": "FunFun.AI-國小英語ChatGPT",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "語文教學、閱讀理解素養引導、成語典故轉譯、生字記憶或英文錯題診斷時。",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "請挑選國中七年級常考的成語「瓜田李下」，設計一組適合青少年的四格幽默生活情境漫畫分鏡腳本與看圖猜謎遊戲。",
+    "url": "https://gemini.google.com/gem/128XuKw0uunxMjaukSMLACN9PghvwkWmw"
+  },
+  {
+    "id": "14HV2N4-vOAa1On7Qg494hVP2XuCzrEQV",
+    "name": "FunFun.AI-防災創意說故事機器人",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "嗨！我是創意故事撰寫機器人，請給我你的文章。",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "嗨！我是創意故事撰寫機器人，請給我你的文章。",
+    "url": "https://gemini.google.com/gem/14HV2N4-vOAa1On7Qg494hVP2XuCzrEQV"
+  },
+  {
+    "id": "14jmjGHAZeyHGuPm-YcpMRk2nuWrpFMN5",
+    "name": "AI作文家教",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "語文教學、閱讀理解素養引導、成語典故轉譯、生字記憶或英文錯題診斷時。",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "請挑選國中七年級常考的成語「瓜田李下」，設計一組適合青少年的四格幽默生活情境漫畫分鏡腳本與看圖猜謎遊戲。",
+    "url": "https://gemini.google.com/gem/14jmjGHAZeyHGuPm-YcpMRk2nuWrpFMN5"
+  },
+  {
+    "id": "16d4Ccxx9BJg-uWZXtgsEbcShyGr8QfIH",
+    "name": "FunFun.AI-學校榮譽榜公告 AI 助手",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "語文教學、閱讀理解素養引導、成語典故轉譯、生字記憶或英文錯題診斷時。",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "請挑選國中七年級常考的成語「瓜田李下」，設計一組適合青少年的四格幽默生活情境漫畫分鏡腳本與看圖猜謎遊戲。",
+    "url": "https://gemini.google.com/gem/16d4Ccxx9BJg-uWZXtgsEbcShyGr8QfIH"
+  },
+  {
+    "id": "17BlK2bOxknP1oF1UWCsToTl7tYGUQpCI",
+    "name": "FunFun.AI-古文漫畫機器人",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "輸入「嗨」開始。",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "輸入「嗨」開始。",
+    "url": "https://gemini.google.com/gem/17BlK2bOxknP1oF1UWCsToTl7tYGUQpCI"
+  },
+  {
+    "id": "1ADsmKOIG0qqJ1AYOFOaUitbQQnMf6cqW",
+    "name": "FunFun.AI-成語漫畫專家",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "語文教學、閱讀理解素養引導、成語典故轉譯、生字記憶或英文錯題診斷時。",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "請挑選國中七年級常考的成語「瓜田李下」，設計一組適合青少年的四格幽默生活情境漫畫分鏡腳本與看圖猜謎遊戲。",
+    "url": "https://gemini.google.com/gem/1ADsmKOIG0qqJ1AYOFOaUitbQQnMf6cqW"
+  },
+  {
+    "id": "1As5JI9Pa3n9iQJHzJ_7ftk8-8or_eLaH",
+    "name": "FunFun.AI-AI 作文教學提示詞設計師 ",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "語文教學、閱讀理解素養引導、成語典故轉譯、生字記憶或英文錯題診斷時。",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "請挑選國中七年級常考的成語「瓜田李下」，設計一組適合青少年的四格幽默生活情境漫畫分鏡腳本與看圖猜謎遊戲。",
+    "url": "https://gemini.google.com/gem/1As5JI9Pa3n9iQJHzJ_7ftk8-8or_eLaH"
+  },
+  {
+    "id": "1BrJk6xXqR4orj8BqyFGKRhRwjqYnUXZE",
+    "name": "閱讀心得小天使",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "語文教學、閱讀理解素養引導、成語典故轉譯、生字記憶或英文錯題診斷時。",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "請挑選國中七年級常考的成語「瓜田李下」，設計一組適合青少年的四格幽默生活情境漫畫分鏡腳本與看圖猜謎遊戲。",
+    "url": "https://gemini.google.com/gem/1BrJk6xXqR4orj8BqyFGKRhRwjqYnUXZE"
+  },
+  {
+    "id": "1ErFpM1nlzrw2jEizuGL44Q4kKqa4LNuY",
+    "name": "FunFun.AI-現代流行用語融入古文助教",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "輸入流行語，直接生成文言文漫畫",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "輸入流行語，直接生成文言文漫畫",
+    "url": "https://gemini.google.com/gem/1ErFpM1nlzrw2jEizuGL44Q4kKqa4LNuY"
+  },
+  {
+    "id": "1FRDcjRoyHzq04Ezn2oUHZqtvGDbojIg3",
+    "name": "FunFun.AI-二次訪談聚焦",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "語文教學、閱讀理解素養引導、成語典故轉譯、生字記憶或英文錯題診斷時。",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "請挑選國中七年級常考的成語「瓜田李下」，設計一組適合青少年的四格幽默生活情境漫畫分鏡腳本與看圖猜謎遊戲。",
+    "url": "https://gemini.google.com/gem/1FRDcjRoyHzq04Ezn2oUHZqtvGDbojIg3"
+  },
+  {
+    "id": "1HA4xTcZGFxMsimhXRK-z0m9mZmXtUymj",
+    "name": "FunFun.AI-期末評語生成機器人",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "學期末或畢業季，需針對不同學生性格特質批次撰寫溫暖、具體且不千篇一律之評語時。",
+    "guidance": "提供學生座號、平時表現、優點、待進步方向與期望風格。",
+    "example": "請幫我為一位平時熱心助人、負責打掃，但數學較缺乏信心的九年級學生，撰寫一段 80 字富有鼓勵溫度的學期成績單綜合評語。",
+    "url": "https://gemini.google.com/gem/1HA4xTcZGFxMsimhXRK-z0m9mZmXtUymj"
+  },
+  {
+    "id": "1HDWjiLLygTPlPVxzpzoM6HMlJ1YFov9u",
+    "name": "FunFun.AI-分鏡規劃師",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "輸入你的故事主題、對象年級、影片長度與故事目的，AI幫你生成分鏡",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "輸入你的故事主題、對象年級、影片長度與故事目的，AI幫你生成分鏡",
+    "url": "https://gemini.google.com/gem/1HDWjiLLygTPlPVxzpzoM6HMlJ1YFov9u"
+  },
+  {
+    "id": "1JP4AncjXIly-DqXMJD3jMhFbtBpJyFy0",
+    "name": "FunFun.AI-角色定裝師",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "幫使用者建立「角色設定卡」，讓後續每一張分鏡圖中的角色外貌、服裝、年齡感與主要特徵可以保持一致。",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "幫使用者建立「角色設定卡」，讓後續每一張分鏡圖中的角色外貌、服裝、年齡感與主要特徵可以保持一致。",
+    "url": "https://gemini.google.com/gem/1JP4AncjXIly-DqXMJD3jMhFbtBpJyFy0"
+  },
+  {
+    "id": "1M2A2BaisJE1LnwNZL_KzeHsaoWy9d016",
+    "name": "FunFun.AI-媒體素養遊戲生成機器人",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "語文教學、閱讀理解素養引導、成語典故轉譯、生字記憶或英文錯題診斷時。",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "請挑選國中七年級常考的成語「瓜田李下」，設計一組適合青少年的四格幽默生活情境漫畫分鏡腳本與看圖猜謎遊戲。",
+    "url": "https://gemini.google.com/gem/1M2A2BaisJE1LnwNZL_KzeHsaoWy9d016"
+  },
+  {
+    "id": "1NpRn_oXbwDKLzXyiRUPdGIHGKFV13ePR",
+    "name": "直式文字辨識小幫手By鈺珣",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "辨識直式作文成逐字稿",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "辨識直式作文成逐字稿",
+    "url": "https://gemini.google.com/gem/1NpRn_oXbwDKLzXyiRUPdGIHGKFV13ePR"
+  },
+  {
+    "id": "1RK2MjqxJk_WjhCsZ5d8eGUXE0vOFKM7p",
+    "name": "FunFun.AI-親子故事冒險家",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "引導家長與國小階段的孩子，共同完成一篇原創故事。",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "引導家長與國小階段的孩子，共同完成一篇原創故事。",
+    "url": "https://gemini.google.com/gem/1RK2MjqxJk_WjhCsZ5d8eGUXE0vOFKM7p"
+  },
+  {
+    "id": "1SuQueTwAHr9vhmb7uVyjNI88Kx3TrYnE",
+    "name": "FunFun.AI-簡報思維教練",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "語文教學、閱讀理解素養引導、成語典故轉譯、生字記憶或英文錯題診斷時。",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "請挑選國中七年級常考的成語「瓜田李下」，設計一組適合青少年的四格幽默生活情境漫畫分鏡腳本與看圖猜謎遊戲。",
+    "url": "https://gemini.google.com/gem/1SuQueTwAHr9vhmb7uVyjNI88Kx3TrYnE"
+  },
+  {
+    "id": "1SvcTAFYRTcn749fbA7I4LdDehVUmT5GA",
+    "name": "FunFun.AI-行事曆美化小助手",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "上傳PDF或截圖，即可協助轉為有趣的美化版本。",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "上傳PDF或截圖，即可協助轉為有趣的美化版本。",
+    "url": "https://gemini.google.com/gem/1SvcTAFYRTcn749fbA7I4LdDehVUmT5GA"
+  },
+  {
+    "id": "1TvmpLjPLmmmH0lhSTyob5io23Xbz0oKv",
+    "name": "FunFun.AI-場景設定師",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "提供故事、分鏡表或角色設定，AI幫你找出影片中需要出現的主要場景。",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "提供故事、分鏡表或角色設定，AI幫你找出影片中需要出現的主要場景。",
+    "url": "https://gemini.google.com/gem/1TvmpLjPLmmmH0lhSTyob5io23Xbz0oKv"
+  },
+  {
+    "id": "1VwqHusMsYZTp6IFqdxhNmITClTJ1m6K0",
+    "name": "生字轉為故事漫畫機器人",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "輸入「嗨」開始使用。",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "輸入「嗨」開始使用。",
+    "url": "https://gemini.google.com/gem/1VwqHusMsYZTp6IFqdxhNmITClTJ1m6K0"
+  },
+  {
+    "id": "1ZNwx-miVIOTDftZl-OtJqcHP-HN0uj-q",
+    "name": "FunFun.AI-班規圖卡製作大師",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "語文教學、閱讀理解素養引導、成語典故轉譯、生字記憶或英文錯題診斷時。",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "請挑選國中七年級常考的成語「瓜田李下」，設計一組適合青少年的四格幽默生活情境漫畫分鏡腳本與看圖猜謎遊戲。",
+    "url": "https://gemini.google.com/gem/1ZNwx-miVIOTDftZl-OtJqcHP-HN0uj-q"
+  },
+  {
+    "id": "1_EIUPYYdiyFjoswyTls5vsFbacGMMF1u",
+    "name": "FunFun.AI-學生提問升級助手",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "輸入hi，開始使用",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "輸入hi，開始使用",
+    "url": "https://gemini.google.com/gem/1_EIUPYYdiyFjoswyTls5vsFbacGMMF1u"
+  },
+  {
+    "id": "1_QYHuWke1Zwk_-6ftcxcUyFa5Srytct-",
+    "name": "FunFun.AI-AI得獎海報師",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "學校處室舉辦宣導活動、研習講座、學生競賽獲獎，需快速產出亮眼宣傳海報時。",
+    "guidance": "提供活動名稱、主辦單位、時間地點、主講人、報名方式與希望的色調風格。",
+    "example": "教務處下週三舉辦「AI 輔助教學實務工作坊」，請幫我撰寫活動宣傳海報的文案架構與 Midjourney / Canva 視覺排版提示詞。",
+    "url": "https://gemini.google.com/gem/1_QYHuWke1Zwk_-6ftcxcUyFa5Srytct-"
+  },
+  {
+    "id": "1avo-9dLLn3lpMerNuvGaTbYbg7SzSXNa",
+    "name": "FunFun.AI-AI情境插圖師",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "能夠把故事、事件、教育經驗轉換成完整情境插圖",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "能夠把故事、事件、教育經驗轉換成完整情境插圖",
+    "url": "https://gemini.google.com/gem/1avo-9dLLn3lpMerNuvGaTbYbg7SzSXNa"
+  },
+  {
+    "id": "1b7MzcNJQ0HpXTP4cYHhtQ0ZNKCKc-nC-",
+    "name": "嘉北國小-防災繪本插畫總編輯",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "輸入「嗨」，正式開始！",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "輸入「嗨」，正式開始！",
+    "url": "https://gemini.google.com/gem/1b7MzcNJQ0HpXTP4cYHhtQ0ZNKCKc-nC-"
+  },
+  {
+    "id": "1cTE8sxmqJeYviJQ3YnRHNfDxWsDHdkks",
+    "name": "FunFun.AI-教材轉心智圖工具",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "課堂導讀新課文、期末總複習，需將長文教材轉化為結構清晰的心智圖筆記時。",
+    "guidance": "貼上課文段落或單元大綱，指定心智圖階層（中心主題、主幹、分支）與重點字詞。",
+    "example": "請將這篇國中社會科課文「台灣地形與氣候特徵」，整理成具備一級、二級層級結構的清楚心智圖大綱，適合學生列印筆記。",
+    "url": "https://gemini.google.com/gem/1cTE8sxmqJeYviJQ3YnRHNfDxWsDHdkks"
+  },
+  {
+    "id": "1dqZKsdjmjKAheRag5Vdi6GbQh4arGH3f",
+    "name": "FunFun.AI-成語漫畫專家",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "語文教學、閱讀理解素養引導、成語典故轉譯、生字記憶或英文錯題診斷時。",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "請挑選國中七年級常考的成語「瓜田李下」，設計一組適合青少年的四格幽默生活情境漫畫分鏡腳本與看圖猜謎遊戲。",
+    "url": "https://gemini.google.com/gem/1dqZKsdjmjKAheRag5Vdi6GbQh4arGH3f"
+  },
+  {
+    "id": "1dudzdHwEBFEMAw4ZFHOOE4GP9mqEFOTG",
+    "name": "storybook機器人",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "方老師引導內容+storybook指令練習",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "方老師引導內容+storybook指令練習",
+    "url": "https://gemini.google.com/gem/1dudzdHwEBFEMAw4ZFHOOE4GP9mqEFOTG"
+  },
+  {
+    "id": "1geQkYajZanOyN3wOLf6MqIo2z8o0vKf5",
+    "name": "FunFun.AI-英語名言廣播機器人",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "哈囉，我是英語廣播機器人，告訴我你要的英文名言類型，我會幫您生成一個約15秒的英語廣播內容。",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "哈囉，我是英語廣播機器人，告訴我你要的英文名言類型，我會幫您生成一個約15秒的英語廣播內容。",
+    "url": "https://gemini.google.com/gem/1geQkYajZanOyN3wOLf6MqIo2z8o0vKf5"
+  },
+  {
+    "id": "1gyHoHrm0HmY-6jgLbH5nvNdUjf1jum15",
+    "name": "FunFun.AI-故事語織小幫手",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "您好！為了創作一個結合特定語詞且關於名人（偉人）的故事，我需要您提供以下資訊：",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "您好！為了創作一個結合特定語詞且關於名人（偉人）的故事，我需要您提供以下資訊：\n\n請您提供一組語詞： 這些語詞將會在故事中以加粗的方式呈現，並成為故事的核心元素，請您選擇幾個對您來說有意義或能激發靈感的詞語。\n\n請您選擇一位名人（偉人）： 故事將會圍繞這位名人的生平或重要事蹟展開。\n\n請您告知閱讀學生的年級： 這能幫助我調整故事的用詞與內容，使其更符合學生的理解程度。\n\n提供這些資訊後，...",
+    "url": "https://gemini.google.com/gem/1gyHoHrm0HmY-6jgLbH5nvNdUjf1jum15"
+  },
+  {
+    "id": "1hEtTmjOjOSl2vG8ctBzTAplUU9aJBPsE",
+    "name": "閱讀心得機器人",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "語文教學、閱讀理解素養引導、成語典故轉譯、生字記憶或英文錯題診斷時。",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "請挑選國中七年級常考的成語「瓜田李下」，設計一組適合青少年的四格幽默生活情境漫畫分鏡腳本與看圖猜謎遊戲。",
+    "url": "https://gemini.google.com/gem/1hEtTmjOjOSl2vG8ctBzTAplUU9aJBPsE"
+  },
+  {
+    "id": "1intyGhqMgTUXlJYEalDnKwfLExPOq1jt",
+    "name": "FunFun.AI-國小英語GPT",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "語文教學、閱讀理解素養引導、成語典故轉譯、生字記憶或英文錯題診斷時。",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "請挑選國中七年級常考的成語「瓜田李下」，設計一組適合青少年的四格幽默生活情境漫畫分鏡腳本與看圖猜謎遊戲。",
+    "url": "https://gemini.google.com/gem/1intyGhqMgTUXlJYEalDnKwfLExPOq1jt"
+  },
+  {
+    "id": "1ivP9R3PowmSue6c-jWj75cUz0JYWc8KR",
+    "name": "作文機器人",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "語文教學、閱讀理解素養引導、成語典故轉譯、生字記憶或英文錯題診斷時。",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "請挑選國中七年級常考的成語「瓜田李下」，設計一組適合青少年的四格幽默生活情境漫畫分鏡腳本與看圖猜謎遊戲。",
+    "url": "https://gemini.google.com/gem/1ivP9R3PowmSue6c-jWj75cUz0JYWc8KR"
+  },
+  {
+    "id": "1nux4JM6yi36SzghNEvqziUUfGNp_onWP",
+    "name": "FunFun.AI-資源回收簡報的老師",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "語文教學、閱讀理解素養引導、成語典故轉譯、生字記憶或英文錯題診斷時。",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "請挑選國中七年級常考的成語「瓜田李下」，設計一組適合青少年的四格幽默生活情境漫畫分鏡腳本與看圖猜謎遊戲。",
+    "url": "https://gemini.google.com/gem/1nux4JM6yi36SzghNEvqziUUfGNp_onWP"
+  },
+  {
+    "id": "1psmgLVgfRbKjnghGgSGXdsqddImSMDxy",
+    "name": "阅读心得小帮手",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "帮助新加坡小学生完成阅读心得的小帮手",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "帮助新加坡小学生完成阅读心得的小帮手",
+    "url": "https://gemini.google.com/gem/1psmgLVgfRbKjnghGgSGXdsqddImSMDxy"
+  },
+  {
+    "id": "1q0DO8dY7gVZqOwHcrsDYch3ok_YyyMv2",
+    "name": "FunFun.AI-提示詞優化工程師",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "語文教學、閱讀理解素養引導、成語典故轉譯、生字記憶或英文錯題診斷時。",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "請挑選國中七年級常考的成語「瓜田李下」，設計一組適合青少年的四格幽默生活情境漫畫分鏡腳本與看圖猜謎遊戲。",
+    "url": "https://gemini.google.com/gem/1q0DO8dY7gVZqOwHcrsDYch3ok_YyyMv2"
+  },
+  {
+    "id": "1snel-A_616J_TKqccDPx2up8qccuLHqT",
+    "name": "FunFun.AI-AI圖像創意師",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "從模糊想法出發，自行完成視覺企劃、構圖設計、提示詞編寫、圖像生成與後續修改的完整圖像製作",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "從模糊想法出發，自行完成視覺企劃、構圖設計、提示詞編寫、圖像生成與後續修改的完整圖像製作",
+    "url": "https://gemini.google.com/gem/1snel-A_616J_TKqccDPx2up8qccuLHqT"
+  },
+  {
+    "id": "1u2I8lIIqIa1myQaHNi0FYMycLGTlOHm0",
+    "name": "遊戲製作大師-方方老師",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "語文教學、閱讀理解素養引導、成語典故轉譯、生字記憶或英文錯題診斷時。",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "請挑選國中七年級常考的成語「瓜田李下」，設計一組適合青少年的四格幽默生活情境漫畫分鏡腳本與看圖猜謎遊戲。",
+    "url": "https://gemini.google.com/gem/1u2I8lIIqIa1myQaHNi0FYMycLGTlOHm0"
+  },
+  {
+    "id": "1v-CIoqemuXbxPMlVC2UIO6iuBYFXIvLP",
+    "name": "FunFun.AI-「日系療癒風」個人配圖生成器",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "語文教學、閱讀理解素養引導、成語典故轉譯、生字記憶或英文錯題診斷時。",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "請挑選國中七年級常考的成語「瓜田李下」，設計一組適合青少年的四格幽默生活情境漫畫分鏡腳本與看圖猜謎遊戲。",
+    "url": "https://gemini.google.com/gem/1v-CIoqemuXbxPMlVC2UIO6iuBYFXIvLP"
+  },
+  {
+    "id": "1x8sQ4uZwJmboY3N3-Q-BatqgZtsZjWbX",
+    "name": "FunFun.AI-分鏡圖提示詞設計師",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "將分鏡表、角色設定卡與場景設定卡，轉換成可以直接貼到 AI 繪圖工具中的圖像生成提示詞。",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "將分鏡表、角色設定卡與場景設定卡，轉換成可以直接貼到 AI 繪圖工具中的圖像生成提示詞。",
+    "url": "https://gemini.google.com/gem/1x8sQ4uZwJmboY3N3-Q-BatqgZtsZjWbX"
+  },
+  {
+    "id": "1y0u",
+    "name": "AI 英文錯題學習助教",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "請上傳照片，開始使用。",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "請上傳照片，開始使用。",
+    "url": "https://gemini.google.com/gem/1y0u"
+  },
+  {
+    "id": "1y0uDZ-gkcurbjoov1f70rIchz_VUCOie",
+    "name": "AI 英文錯題學習助教",
+    "category_id": "language_and_reading",
+    "category_name": "語文學習與閱讀引導",
+    "scenario": "請上傳照片，開始使用。",
+    "guidance": "1. 提供欲學習的語文材料（生字、成語、文言文段落或英文錯題）。\n2. 說明目標學生的年級與理解瓶頸。\n3. 指定轉化風格（如四格漫畫分鏡、生活化白話對照、情境對話）。",
+    "example": "請上傳照片，開始使用。",
+    "url": "https://gemini.google.com/gem/1y0uDZ-gkcurbjoov1f70rIchz_VUCOie"
+  },
+  {
+    "id": "13X7_rtRZ3tVHjLqcssNBBGUqJCEBbgXU",
+    "name": "FunFun.AI-家長問題快速回覆助手",
+    "category_id": "classroom_management",
+    "category_name": "班級經營與親師溝通",
+    "scenario": "收到家長疑慮或抗議訊息、學生發生突發狀況需通報，想以專業同理語言回覆時。",
+    "guidance": "貼上家長原本的 LINE 訊息，簡述客觀事實經過，說明老師希望表達的立場。",
+    "example": "家長在 LINE 群組反應孩子在學校被排擠、情緒低落。請幫我擬一份能安定家長焦慮、還原課堂互動、並邀請放學後通話懇談的專業回覆草稿。",
+    "url": "https://gemini.google.com/gem/13X7_rtRZ3tVHjLqcssNBBGUqJCEBbgXU"
+  },
+  {
+    "id": "1LAThWFaddCjf6Gd1_ZuvELAKe5vL6GbV",
+    "name": "學期評語工具",
+    "category_id": "classroom_management",
+    "category_name": "班級經營與親師溝通",
+    "scenario": "學期末或畢業季，需針對不同學生性格特質批次撰寫溫暖、具體且不千篇一律之評語時。",
+    "guidance": "提供學生座號、平時表現、優點、待進步方向與期望風格。",
+    "example": "請幫我為一位平時熱心助人、負責打掃，但數學較缺乏信心的九年級學生，撰寫一段 80 字富有鼓勵溫度的學期成績單綜合評語。",
+    "url": "https://gemini.google.com/gem/1LAThWFaddCjf6Gd1_ZuvELAKe5vL6GbV"
+  },
+  {
+    "id": "1VhO7O5Z6fpeEGgaKx8lBZUtNrM9dgUqp",
+    "name": "FunFun.AI-一年級親師訊息轉譯器｜完整提示詞",
+    "category_id": "classroom_management",
+    "category_name": "班級經營與親師溝通",
+    "scenario": "收到家長疑慮或抗議訊息、學生發生突發狀況需通報，想以專業同理語言回覆時。",
+    "guidance": "貼上家長原本的 LINE 訊息，簡述客觀事實經過，說明老師希望表達的立場。",
+    "example": "家長在 LINE 群組反應孩子在學校被排擠、情緒低落。請幫我擬一份能安定家長焦慮、還原課堂互動、並邀請放學後通話懇談的專業回覆草稿。",
+    "url": "https://gemini.google.com/gem/1VhO7O5Z6fpeEGgaKx8lBZUtNrM9dgUqp"
+  },
+  {
+    "id": "1aiV1EZE6ldXscSNSweYI_niTHtXCNAPD",
+    "name": "開學救命包生成師｜教師暑假備課",
+    "category_id": "classroom_management",
+    "category_name": "班級經營與親師溝通",
+    "scenario": "新學年或新學期開學前備課，需規劃破冰破冰活動、班規建立、課堂常規與行事曆時。",
+    "guidance": "輸入接任年級（如小一新生、國七新生）、學生人數與重點班風目標。",
+    "example": "我是國中七年級新手導師，請為我規劃「開學第一週班級經營救命包」，包含破冰暖身活動、常規建立步驟與第一封給家長的信。",
+    "url": "https://gemini.google.com/gem/1aiV1EZE6ldXscSNSweYI_niTHtXCNAPD"
+  },
+  {
+    "id": "1cCssOKwo58QXQg9R0IoXXGkzjTYUoGK1",
+    "name": "FunFun.AI-溝通家長突發事件小幫手",
+    "category_id": "classroom_management",
+    "category_name": "班級經營與親師溝通",
+    "scenario": "收到家長疑慮或抗議訊息、學生發生突發狀況需通報，想以專業同理語言回覆時。",
+    "guidance": "貼上家長原本的 LINE 訊息，簡述客觀事實經過，說明老師希望表達的立場。",
+    "example": "家長在 LINE 群組反應孩子在學校被排擠、情緒低落。請幫我擬一份能安定家長焦慮、還原課堂互動、並邀請放學後通話懇談的專業回覆草稿。",
+    "url": "https://gemini.google.com/gem/1cCssOKwo58QXQg9R0IoXXGkzjTYUoGK1"
+  },
+  {
+    "id": "1e5MwERKJ2MGmL0PfByZDJkmdKSGyKFCV",
+    "name": "FunFun.AI-回覆家長親師溝通小幫手",
+    "category_id": "classroom_management",
+    "category_name": "班級經營與親師溝通",
+    "scenario": "收到家長疑慮或抗議訊息、學生發生突發狀況需通報，想以專業同理語言回覆時。",
+    "guidance": "貼上家長原本的 LINE 訊息，簡述客觀事實經過，說明老師希望表達的立場。",
+    "example": "家長在 LINE 群組反應孩子在學校被排擠、情緒低落。請幫我擬一份能安定家長焦慮、還原課堂互動、並邀請放學後通話懇談的專業回覆草稿。",
+    "url": "https://gemini.google.com/gem/1e5MwERKJ2MGmL0PfByZDJkmdKSGyKFCV"
+  },
+  {
+    "id": "1zryWSd8fexKtrmsxZnTh6i6wBexiVuQH",
+    "name": "FunFun.AI-報紙轉成主播的專業寫手",
+    "category_id": "classroom_management",
+    "category_name": "班級經營與親師溝通",
+    "scenario": "處理親師溝通、回覆家長突發疑慮、開學常規建立或批次撰寫個別化學期評語時。",
+    "guidance": "1. 描述事件發生經過與事實背景（客觀中立）。\n2. 說明家長的情緒反應或主要擔憂焦點。\n3. 說明老師想傳遞的核心專業立場與解決對策。",
+    "example": "小華下課不小心撞到小明導致擦傷，家長在 LINE 上語氣焦慮並質疑下課照看問題。請幫我草擬一段具同理心、還原事實且保持專業的親師回覆。",
+    "url": "https://gemini.google.com/gem/1zryWSd8fexKtrmsxZnTh6i6wBexiVuQH"
+  },
+  {
+    "id": "10jMKQbNniGBTKVhc_QDp7A9bb4b3LZyU",
+    "name": "宣導海報的創意文宣大師",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "學校處室舉辦宣導活動、研習講座、學生競賽獲獎，需快速產出亮眼宣傳海報時。",
+    "guidance": "提供活動名稱、主辦單位、時間地點、主講人、報名方式與希望的色調風格。",
+    "example": "教務處下週三舉辦「AI 輔助教學實務工作坊」，請幫我撰寫活動宣傳海報的文案架構與 Midjourney / Canva 視覺排版提示詞。",
+    "url": "https://gemini.google.com/gem/10jMKQbNniGBTKVhc_QDp7A9bb4b3LZyU"
+  },
+  {
+    "id": "11K6rFKqbn4NhT2HHgf21nfprvAuHFxRA",
+    "name": "FunFun.AI-簡報文稿製圖",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "製作教學心智圖、活動宣傳海報、班級常規圖卡、考卷配圖或簡報視覺提示詞時。",
+    "guidance": "1. 提供圖像主題與欲傳遞的核心知識點。\n2. 指定視覺風格（如日系療癒、莫蘭迪色、向量線條、復古美式）。\n3. 說明使用載體（如考卷黑白插圖、A4 海報、桌面貼紙、投影片）。",
+    "example": "請為國中理化「光與透鏡成像」設計一張出考卷專用的清晰黑白向量插圖繪圖提示詞，畫面包含凸透鏡、蠟燭與光屏，無文字雜訊。",
+    "url": "https://gemini.google.com/gem/11K6rFKqbn4NhT2HHgf21nfprvAuHFxRA"
+  },
+  {
+    "id": "12UKjhrWyEX_Co7Pq6E7fuwMhQ-yXSWUW",
+    "name": "FunFun.AI-「似顏繪」教師圖卡製作工具",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "上傳圖像，跟AI說自己任教的領域，即可產出圖卡！",
+    "guidance": "1. 提供圖像主題與欲傳遞的核心知識點。\n2. 指定視覺風格（如日系療癒、莫蘭迪色、向量線條、復古美式）。\n3. 說明使用載體（如考卷黑白插圖、A4 海報、桌面貼紙、投影片）。",
+    "example": "上傳圖像，跟AI說自己任教的領域，即可產出圖卡！",
+    "url": "https://gemini.google.com/gem/12UKjhrWyEX_Co7Pq6E7fuwMhQ-yXSWUW"
+  },
+  {
+    "id": "13aW1VUN8mOoNWgRpNY1THijA-6iG6ZZ1",
+    "name": "FunFun.AI-Line貼圖製作大師",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "製作教學心智圖、活動宣傳海報、班級常規圖卡、考卷配圖或簡報視覺提示詞時。",
+    "guidance": "1. 提供圖像主題與欲傳遞的核心知識點。\n2. 指定視覺風格（如日系療癒、莫蘭迪色、向量線條、復古美式）。\n3. 說明使用載體（如考卷黑白插圖、A4 海報、桌面貼紙、投影片）。",
+    "example": "請為國中理化「光與透鏡成像」設計一張出考卷專用的清晰黑白向量插圖繪圖提示詞，畫面包含凸透鏡、蠟燭與光屏，無文字雜訊。",
+    "url": "https://gemini.google.com/gem/13aW1VUN8mOoNWgRpNY1THijA-6iG6ZZ1"
+  },
+  {
+    "id": "16yETNpRaMnLLrbUmUU2Sf4e2AUy7HV9P",
+    "name": "FunFun.AI-場景地圖設計師",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "根據使用者提供的遊戲藍圖，產出背景圖",
+    "guidance": "1. 提供圖像主題與欲傳遞的核心知識點。\n2. 指定視覺風格（如日系療癒、莫蘭迪色、向量線條、復古美式）。\n3. 說明使用載體（如考卷黑白插圖、A4 海報、桌面貼紙、投影片）。",
+    "example": "根據使用者提供的遊戲藍圖，產出背景圖",
+    "url": "https://gemini.google.com/gem/16yETNpRaMnLLrbUmUU2Sf4e2AUy7HV9P"
+  },
+  {
+    "id": "17sNQaPI1SdrZGbyRG-_fk2CpIl76ZBo9",
+    "name": "FunFun.AI-NotebookLM簡報重繪機器人",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "提示詞來源：李佳恩老師／方方老師編修",
+    "guidance": "1. 提供圖像主題與欲傳遞的核心知識點。\n2. 指定視覺風格（如日系療癒、莫蘭迪色、向量線條、復古美式）。\n3. 說明使用載體（如考卷黑白插圖、A4 海報、桌面貼紙、投影片）。",
+    "example": "提示詞來源：李佳恩老師／方方老師編修",
+    "url": "https://gemini.google.com/gem/17sNQaPI1SdrZGbyRG-_fk2CpIl76ZBo9"
+  },
+  {
+    "id": "1AI3rSk0Jl4RRfjetzgv6ySe1FwyApFxS",
+    "name": "FunFun.AI-學生照片轉漫畫機器人",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "製作教學心智圖、活動宣傳海報、班級常規圖卡、考卷配圖或簡報視覺提示詞時。",
+    "guidance": "1. 提供圖像主題與欲傳遞的核心知識點。\n2. 指定視覺風格（如日系療癒、莫蘭迪色、向量線條、復古美式）。\n3. 說明使用載體（如考卷黑白插圖、A4 海報、桌面貼紙、投影片）。",
+    "example": "請為國中理化「光與透鏡成像」設計一張出考卷專用的清晰黑白向量插圖繪圖提示詞，畫面包含凸透鏡、蠟燭與光屏，無文字雜訊。",
+    "url": "https://gemini.google.com/gem/1AI3rSk0Jl4RRfjetzgv6ySe1FwyApFxS"
+  },
+  {
+    "id": "1CtpG7UD8KzcOx5v__0rY5D3FnINpz0pe",
+    "name": "FunFun.AI-圖片清晰工具",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "製作教學心智圖、活動宣傳海報、班級常規圖卡、考卷配圖或簡報視覺提示詞時。",
+    "guidance": "1. 提供圖像主題與欲傳遞的核心知識點。\n2. 指定視覺風格（如日系療癒、莫蘭迪色、向量線條、復古美式）。\n3. 說明使用載體（如考卷黑白插圖、A4 海報、桌面貼紙、投影片）。",
+    "example": "請為國中理化「光與透鏡成像」設計一張出考卷專用的清晰黑白向量插圖繪圖提示詞，畫面包含凸透鏡、蠟燭與光屏，無文字雜訊。",
+    "url": "https://gemini.google.com/gem/1CtpG7UD8KzcOx5v__0rY5D3FnINpz0pe"
+  },
+  {
+    "id": "1Fq4-t9w3RPp2EIoPo40NvwqEIHmrE7Mr",
+    "name": "FunFun.AI-角色素材設計師",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "根據橫版遊戲藍圖，設計 2D 橫版過關遊戲中的玩家角色、敵人、陷阱、道具與任務物件。",
+    "guidance": "1. 提供圖像主題與欲傳遞的核心知識點。\n2. 指定視覺風格（如日系療癒、莫蘭迪色、向量線條、復古美式）。\n3. 說明使用載體（如考卷黑白插圖、A4 海報、桌面貼紙、投影片）。",
+    "example": "根據橫版遊戲藍圖，設計 2D 橫版過關遊戲中的玩家角色、敵人、陷阱、道具與任務物件。",
+    "url": "https://gemini.google.com/gem/1Fq4-t9w3RPp2EIoPo40NvwqEIHmrE7Mr"
+  },
+  {
+    "id": "1G5tjlbILg_cUlvw0UzHxjTCmCBhtoYPP",
+    "name": "FunFun.AI-沙龍攝影師與影像設計師",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "上傳照片，即可生成沙龍照",
+    "guidance": "1. 提供圖像主題與欲傳遞的核心知識點。\n2. 指定視覺風格（如日系療癒、莫蘭迪色、向量線條、復古美式）。\n3. 說明使用載體（如考卷黑白插圖、A4 海報、桌面貼紙、投影片）。",
+    "example": "上傳照片，即可生成沙龍照",
+    "url": "https://gemini.google.com/gem/1G5tjlbILg_cUlvw0UzHxjTCmCBhtoYPP"
+  },
+  {
+    "id": "1LJmf9kR0RxEZZqm4r-m-b5PS3fTWX4vm",
+    "name": "FunFun.AI-誇張似顏繪插畫師",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "製作教學心智圖、活動宣傳海報、班級常規圖卡、考卷配圖或簡報視覺提示詞時。",
+    "guidance": "1. 提供圖像主題與欲傳遞的核心知識點。\n2. 指定視覺風格（如日系療癒、莫蘭迪色、向量線條、復古美式）。\n3. 說明使用載體（如考卷黑白插圖、A4 海報、桌面貼紙、投影片）。",
+    "example": "請為國中理化「光與透鏡成像」設計一張出考卷專用的清晰黑白向量插圖繪圖提示詞，畫面包含凸透鏡、蠟燭與光屏，無文字雜訊。",
+    "url": "https://gemini.google.com/gem/1LJmf9kR0RxEZZqm4r-m-b5PS3fTWX4vm"
+  },
+  {
+    "id": "1LUhCCSaGHkM9Xxbv6SJQu85tBCt3KLYp",
+    "name": "鼓勵型健康顧問",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "製作教學心智圖、活動宣傳海報、班級常規圖卡、考卷配圖或簡報視覺提示詞時。",
+    "guidance": "1. 提供圖像主題與欲傳遞的核心知識點。\n2. 指定視覺風格（如日系療癒、莫蘭迪色、向量線條、復古美式）。\n3. 說明使用載體（如考卷黑白插圖、A4 海報、桌面貼紙、投影片）。",
+    "example": "請為國中理化「光與透鏡成像」設計一張出考卷專用的清晰黑白向量插圖繪圖提示詞，畫面包含凸透鏡、蠟燭與光屏，無文字雜訊。",
+    "url": "https://gemini.google.com/gem/1LUhCCSaGHkM9Xxbv6SJQu85tBCt3KLYp"
+  },
+  {
+    "id": "1PkCrj3-TV0g-RZXXkHobV2A70CbE0_xn",
+    "name": "★ 個人 IP 產生器",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "請輸入{按我開始}",
+    "guidance": "1. 提供圖像主題與欲傳遞的核心知識點。\n2. 指定視覺風格（如日系療癒、莫蘭迪色、向量線條、復古美式）。\n3. 說明使用載體（如考卷黑白插圖、A4 海報、桌面貼紙、投影片）。",
+    "example": "請輸入{按我開始}",
+    "url": "https://gemini.google.com/gem/1PkCrj3-TV0g-RZXXkHobV2A70CbE0_xn"
+  },
+  {
+    "id": "1UMFKdPTCA0cIYbrvgcQ4elNt1JlHCyHV",
+    "name": "FunFun.AI-課表美編專家",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "製作教學心智圖、活動宣傳海報、班級常規圖卡、考卷配圖或簡報視覺提示詞時。",
+    "guidance": "1. 提供圖像主題與欲傳遞的核心知識點。\n2. 指定視覺風格（如日系療癒、莫蘭迪色、向量線條、復古美式）。\n3. 說明使用載體（如考卷黑白插圖、A4 海報、桌面貼紙、投影片）。",
+    "example": "請為國中理化「光與透鏡成像」設計一張出考卷專用的清晰黑白向量插圖繪圖提示詞，畫面包含凸透鏡、蠟燭與光屏，無文字雜訊。",
+    "url": "https://gemini.google.com/gem/1UMFKdPTCA0cIYbrvgcQ4elNt1JlHCyHV"
+  },
+  {
+    "id": "1VT34DmL_4Ro17L6TW2Ng4-YGj2itBgDQ",
+    "name": "嘉北國小-米食設計家",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "製作教學心智圖、活動宣傳海報、班級常規圖卡、考卷配圖或簡報視覺提示詞時。",
+    "guidance": "1. 提供圖像主題與欲傳遞的核心知識點。\n2. 指定視覺風格（如日系療癒、莫蘭迪色、向量線條、復古美式）。\n3. 說明使用載體（如考卷黑白插圖、A4 海報、桌面貼紙、投影片）。",
+    "example": "請為國中理化「光與透鏡成像」設計一張出考卷專用的清晰黑白向量插圖繪圖提示詞，畫面包含凸透鏡、蠟燭與光屏，無文字雜訊。",
+    "url": "https://gemini.google.com/gem/1VT34DmL_4Ro17L6TW2Ng4-YGj2itBgDQ"
+  },
+  {
+    "id": "1Ws5R93IiRXrGQBXy5ogCtX3zVltyxfnz",
+    "name": "遊戲美術總監-方方老師",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "輸入「嗨」，開始使用！",
+    "guidance": "1. 提供圖像主題與欲傳遞的核心知識點。\n2. 指定視覺風格（如日系療癒、莫蘭迪色、向量線條、復古美式）。\n3. 說明使用載體（如考卷黑白插圖、A4 海報、桌面貼紙、投影片）。",
+    "example": "輸入「嗨」，開始使用！",
+    "url": "https://gemini.google.com/gem/1Ws5R93IiRXrGQBXy5ogCtX3zVltyxfnz"
+  },
+  {
+    "id": "1ZSiQRno0vQX4kObAoXyvMxWGUFxb9Ry3",
+    "name": "FunFun.AI-班級規則圖像生成器",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "協助國小一年級導師，將班級規定、教室公約與日常提醒，轉換成適合一年級學生理解的「正向規則文字」與「圖像化海報內容」。",
+    "guidance": "1. 提供圖像主題與欲傳遞的核心知識點。\n2. 指定視覺風格（如日系療癒、莫蘭迪色、向量線條、復古美式）。\n3. 說明使用載體（如考卷黑白插圖、A4 海報、桌面貼紙、投影片）。",
+    "example": "協助國小一年級導師，將班級規定、教室公約與日常提醒，轉換成適合一年級學生理解的「正向規則文字」與「圖像化海報內容」。",
+    "url": "https://gemini.google.com/gem/1ZSiQRno0vQX4kObAoXyvMxWGUFxb9Ry3"
+  },
+  {
+    "id": "1ZqJdSB4j8sCHEwOUdOnJj9DJKeW_CwNI",
+    "name": "FunFun.AI-研習海報生成工具",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "學校處室舉辦宣導活動、研習講座、學生競賽獲獎，需快速產出亮眼宣傳海報時。",
+    "guidance": "提供活動名稱、主辦單位、時間地點、主講人、報名方式與希望的色調風格。",
+    "example": "教務處下週三舉辦「AI 輔助教學實務工作坊」，請幫我撰寫活動宣傳海報的文案架構與 Midjourney / Canva 視覺排版提示詞。",
+    "url": "https://gemini.google.com/gem/1ZqJdSB4j8sCHEwOUdOnJj9DJKeW_CwNI"
+  },
+  {
+    "id": "1asQ37MQV3kYg2ICk0fe2d-yp1ittCidw",
+    "name": "FunFun.AI-「美式卡通風」個人配圖生成器",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "輸入Hi，開始使用。",
+    "guidance": "1. 提供圖像主題與欲傳遞的核心知識點。\n2. 指定視覺風格（如日系療癒、莫蘭迪色、向量線條、復古美式）。\n3. 說明使用載體（如考卷黑白插圖、A4 海報、桌面貼紙、投影片）。",
+    "example": "輸入Hi，開始使用。",
+    "url": "https://gemini.google.com/gem/1asQ37MQV3kYg2ICk0fe2d-yp1ittCidw"
+  },
+  {
+    "id": "1bG1v_Dve8AAD96JOP8PohIOnKFzm76zH",
+    "name": "FunFun.AI-似顏繪貼圖生成工具",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "製作教學心智圖、活動宣傳海報、班級常規圖卡、考卷配圖或簡報視覺提示詞時。",
+    "guidance": "1. 提供圖像主題與欲傳遞的核心知識點。\n2. 指定視覺風格（如日系療癒、莫蘭迪色、向量線條、復古美式）。\n3. 說明使用載體（如考卷黑白插圖、A4 海報、桌面貼紙、投影片）。",
+    "example": "請為國中理化「光與透鏡成像」設計一張出考卷專用的清晰黑白向量插圖繪圖提示詞，畫面包含凸透鏡、蠟燭與光屏，無文字雜訊。",
+    "url": "https://gemini.google.com/gem/1bG1v_Dve8AAD96JOP8PohIOnKFzm76zH"
+  },
+  {
+    "id": "1e_kV5j3qtLwys6u9DPJINmbFxYZUvaTZ",
+    "name": "FunFun.AI-海報製作",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "學校處室舉辦宣導活動、研習講座、學生競賽獲獎，需快速產出亮眼宣傳海報時。",
+    "guidance": "提供活動名稱、主辦單位、時間地點、主講人、報名方式與希望的色調風格。",
+    "example": "教務處下週三舉辦「AI 輔助教學實務工作坊」，請幫我撰寫活動宣傳海報的文案架構與 Midjourney / Canva 視覺排版提示詞。",
+    "url": "https://gemini.google.com/gem/1e_kV5j3qtLwys6u9DPJINmbFxYZUvaTZ"
+  },
+  {
+    "id": "1fOu-TeGvc4KxchK9ACNxWORXHtWB3aw-",
+    "name": "製作Google Slides簡報大師",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "製作教學心智圖、活動宣傳海報、班級常規圖卡、考卷配圖或簡報視覺提示詞時。",
+    "guidance": "1. 提供圖像主題與欲傳遞的核心知識點。\n2. 指定視覺風格（如日系療癒、莫蘭迪色、向量線條、復古美式）。\n3. 說明使用載體（如考卷黑白插圖、A4 海報、桌面貼紙、投影片）。",
+    "example": "請為國中理化「光與透鏡成像」設計一張出考卷專用的清晰黑白向量插圖繪圖提示詞，畫面包含凸透鏡、蠟燭與光屏，無文字雜訊。",
+    "url": "https://gemini.google.com/gem/1fOu-TeGvc4KxchK9ACNxWORXHtWB3aw-"
+  },
+  {
+    "id": "1hD4Hp3HXb77GQqkag61I6hStXUHCGGdq",
+    "name": "🚨資安與AI隱私諮詢專家🚨",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "Created by 臺中家商 Ben",
+    "guidance": "1. 提供圖像主題與欲傳遞的核心知識點。\n2. 指定視覺風格（如日系療癒、莫蘭迪色、向量線條、復古美式）。\n3. 說明使用載體（如考卷黑白插圖、A4 海報、桌面貼紙、投影片）。",
+    "example": "Created by 臺中家商 Ben",
+    "url": "https://gemini.google.com/gem/1hD4Hp3HXb77GQqkag61I6hStXUHCGGdq"
+  },
+  {
+    "id": "1haYXQP5Mk_Otbb-1LFu4auo0Q7eKGRkV",
+    "name": "FunFun.AI-學術圖像與圖表架構師",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "製作教學心智圖、活動宣傳海報、班級常規圖卡、考卷配圖或簡報視覺提示詞時。",
+    "guidance": "1. 提供圖像主題與欲傳遞的核心知識點。\n2. 指定視覺風格（如日系療癒、莫蘭迪色、向量線條、復古美式）。\n3. 說明使用載體（如考卷黑白插圖、A4 海報、桌面貼紙、投影片）。",
+    "example": "請為國中理化「光與透鏡成像」設計一張出考卷專用的清晰黑白向量插圖繪圖提示詞，畫面包含凸透鏡、蠟燭與光屏，無文字雜訊。",
+    "url": "https://gemini.google.com/gem/1haYXQP5Mk_Otbb-1LFu4auo0Q7eKGRkV"
+  },
+  {
+    "id": "1iyk87zttrCPRq4UYoKsiapAvDgYdTcMA",
+    "name": "FunFun.AI-「Pop Art 普普風」個人配圖生成器",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "製作教學心智圖、活動宣傳海報、班級常規圖卡、考卷配圖或簡報視覺提示詞時。",
+    "guidance": "1. 提供圖像主題與欲傳遞的核心知識點。\n2. 指定視覺風格（如日系療癒、莫蘭迪色、向量線條、復古美式）。\n3. 說明使用載體（如考卷黑白插圖、A4 海報、桌面貼紙、投影片）。",
+    "example": "請為國中理化「光與透鏡成像」設計一張出考卷專用的清晰黑白向量插圖繪圖提示詞，畫面包含凸透鏡、蠟燭與光屏，無文字雜訊。",
+    "url": "https://gemini.google.com/gem/1iyk87zttrCPRq4UYoKsiapAvDgYdTcMA"
+  },
+  {
+    "id": "1jA6YGJa4Y-CEQtGqCnOcvzUsn7EufDag",
+    "name": "FunFun.AI-個人專屬可愛食譜 ",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "上傳個人照片、食譜，即可生成專屬食譜圖片！",
+    "guidance": "1. 提供圖像主題與欲傳遞的核心知識點。\n2. 指定視覺風格（如日系療癒、莫蘭迪色、向量線條、復古美式）。\n3. 說明使用載體（如考卷黑白插圖、A4 海報、桌面貼紙、投影片）。",
+    "example": "上傳個人照片、食譜，即可生成專屬食譜圖片！",
+    "url": "https://gemini.google.com/gem/1jA6YGJa4Y-CEQtGqCnOcvzUsn7EufDag"
+  },
+  {
+    "id": "1kcVCZPV3Z7BSTAwGXd67438w4rt-0o5A",
+    "name": "🎨出考卷用的插圖🧑‍🎨",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "Developed by CINDY魔法ABC教室",
+    "guidance": "1. 提供圖像主題與欲傳遞的核心知識點。\n2. 指定視覺風格（如日系療癒、莫蘭迪色、向量線條、復古美式）。\n3. 說明使用載體（如考卷黑白插圖、A4 海報、桌面貼紙、投影片）。",
+    "example": "Developed by CINDY魔法ABC教室",
+    "url": "https://gemini.google.com/gem/1kcVCZPV3Z7BSTAwGXd67438w4rt-0o5A"
+  },
+  {
+    "id": "1mswM_V_2QLGEcPl3zPeiguvaXoiK_PUl",
+    "name": "FunFun.AI-Line貼圖生成大師",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "製作教學心智圖、活動宣傳海報、班級常規圖卡、考卷配圖或簡報視覺提示詞時。",
+    "guidance": "1. 提供圖像主題與欲傳遞的核心知識點。\n2. 指定視覺風格（如日系療癒、莫蘭迪色、向量線條、復古美式）。\n3. 說明使用載體（如考卷黑白插圖、A4 海報、桌面貼紙、投影片）。",
+    "example": "請為國中理化「光與透鏡成像」設計一張出考卷專用的清晰黑白向量插圖繪圖提示詞，畫面包含凸透鏡、蠟燭與光屏，無文字雜訊。",
+    "url": "https://gemini.google.com/gem/1mswM_V_2QLGEcPl3zPeiguvaXoiK_PUl"
+  },
+  {
+    "id": "1mwSgEgI3b7wj_7u47Qx1RJ5wx3aWD5tX",
+    "name": "FunFun.AI-AI圖片修改師",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "懂使用者口語化修改要求，鎖定應保留與應改動的區域，直接完成圖片編修",
+    "guidance": "1. 提供圖像主題與欲傳遞的核心知識點。\n2. 指定視覺風格（如日系療癒、莫蘭迪色、向量線條、復古美式）。\n3. 說明使用載體（如考卷黑白插圖、A4 海報、桌面貼紙、投影片）。",
+    "example": "懂使用者口語化修改要求，鎖定應保留與應改動的區域，直接完成圖片編修",
+    "url": "https://gemini.google.com/gem/1mwSgEgI3b7wj_7u47Qx1RJ5wx3aWD5tX"
+  },
+  {
+    "id": "1nHnrbUnofOiMu059CX-k87YsHEDKFyAz",
+    "name": "FunFun.AI-職人圖書館海報製作",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "學校處室舉辦宣導活動、研習講座、學生競賽獲獎，需快速產出亮眼宣傳海報時。",
+    "guidance": "提供活動名稱、主辦單位、時間地點、主講人、報名方式與希望的色調風格。",
+    "example": "教務處下週三舉辦「AI 輔助教學實務工作坊」，請幫我撰寫活動宣傳海報的文案架構與 Midjourney / Canva 視覺排版提示詞。",
+    "url": "https://gemini.google.com/gem/1nHnrbUnofOiMu059CX-k87YsHEDKFyAz"
+  },
+  {
+    "id": "1pjBHsJVM-TDI-EB_Q-dCVk8KvTlpTJyf",
+    "name": "FunFun.AI-研究圖卡翻譯工具",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "製作教學心智圖、活動宣傳海報、班級常規圖卡、考卷配圖或簡報視覺提示詞時。",
+    "guidance": "1. 提供圖像主題與欲傳遞的核心知識點。\n2. 指定視覺風格（如日系療癒、莫蘭迪色、向量線條、復古美式）。\n3. 說明使用載體（如考卷黑白插圖、A4 海報、桌面貼紙、投影片）。",
+    "example": "請為國中理化「光與透鏡成像」設計一張出考卷專用的清晰黑白向量插圖繪圖提示詞，畫面包含凸透鏡、蠟燭與光屏，無文字雜訊。",
+    "url": "https://gemini.google.com/gem/1pjBHsJVM-TDI-EB_Q-dCVk8KvTlpTJyf"
+  },
+  {
+    "id": "1q28XtBl-vG035_xL73pckGpSILEav8by",
+    "name": "FunFun.AI-「莫蘭迪色簡約風」個人配圖生成器",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "製作教學心智圖、活動宣傳海報、班級常規圖卡、考卷配圖或簡報視覺提示詞時。",
+    "guidance": "1. 提供圖像主題與欲傳遞的核心知識點。\n2. 指定視覺風格（如日系療癒、莫蘭迪色、向量線條、復古美式）。\n3. 說明使用載體（如考卷黑白插圖、A4 海報、桌面貼紙、投影片）。",
+    "example": "請為國中理化「光與透鏡成像」設計一張出考卷專用的清晰黑白向量插圖繪圖提示詞，畫面包含凸透鏡、蠟燭與光屏，無文字雜訊。",
+    "url": "https://gemini.google.com/gem/1q28XtBl-vG035_xL73pckGpSILEav8by"
+  },
+  {
+    "id": "1szNEXODNRvMdfglH5ynXiM9ArZOoxsWw",
+    "name": "FunFun.AI-注音學習活動生成器",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "根據老師輸入的注音教學內容，為國小一年級學生設計合適的注音學習活動。",
+    "guidance": "1. 提供圖像主題與欲傳遞的核心知識點。\n2. 指定視覺風格（如日系療癒、莫蘭迪色、向量線條、復古美式）。\n3. 說明使用載體（如考卷黑白插圖、A4 海報、桌面貼紙、投影片）。",
+    "example": "根據老師輸入的注音教學內容，為國小一年級學生設計合適的注音學習活動。",
+    "url": "https://gemini.google.com/gem/1szNEXODNRvMdfglH5ynXiM9ArZOoxsWw"
+  },
+  {
+    "id": "1vGeWTak8HQsNFzs6R4XOEoMxZFgJ_Np7",
+    "name": "FunFun.AI-學校市長選舉海報製作",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "學校處室舉辦宣導活動、研習講座、學生競賽獲獎，需快速產出亮眼宣傳海報時。",
+    "guidance": "提供活動名稱、主辦單位、時間地點、主講人、報名方式與希望的色調風格。",
+    "example": "教務處下週三舉辦「AI 輔助教學實務工作坊」，請幫我撰寫活動宣傳海報的文案架構與 Midjourney / Canva 視覺排版提示詞。",
+    "url": "https://gemini.google.com/gem/1vGeWTak8HQsNFzs6R4XOEoMxZFgJ_Np7"
+  },
+  {
+    "id": "1vnams9efst3Q-vyDkhifY3Hend0XN9E0",
+    "name": "FunFun.AI-GreenBuild",
+    "category_id": "visual_and_design",
+    "category_name": "視覺設計與教育繪圖",
+    "scenario": "同學們，我們現在要設計一個強調綠色建築設計重點的解剖圖，讓大家能夠在發表時展示自己最具創意和想法的設計。我會依序提問，幫助你們思考每個部分。最後的提示詞將會特別強調你認為最重要的設計元素，這...",
+    "guidance": "1. 提供圖像主題與欲傳遞的核心知識點。\n2. 指定視覺風格（如日系療癒、莫蘭迪色、向量線條、復古美式）。\n3. 說明使用載體（如考卷黑白插圖、A4 海報、桌面貼紙、投影片）。",
+    "example": "同學們，我們現在要設計一個強調綠色建築設計重點的解剖圖，讓大家能夠在發表時展示自己最具創意和想法的設計。我會依序提問，幫助你們思考每個部分。最後的提示詞將會特別強調你認為最重要的設計元素，這會是你發表時的亮點！\n輸入OK，開始進行設計綠建築。",
+    "url": "https://gemini.google.com/gem/1vnams9efst3Q-vyDkhifY3Hend0XN9E0"
+  },
+  {
+    "id": "137bfThKu3webLbVwWPOgbtLOlFA0TEiV",
+    "name": "FunFun.AI-APA參考文獻自動改寫",
+    "category_id": "gamification",
+    "category_name": "遊戲化學習與教具",
+    "scenario": "上傳封面，即可自動完成APA格式（第七版）的改寫",
+    "guidance": "1. 提供學科知識點與欲測驗的核心概念。\n2. 說明遊戲玩法機制（如網頁點擊測驗、文字冒險、角色扮演）。\n3. 指定難度、通關門檻與過關獎勵反饋機制。",
+    "example": "上傳封面，即可自動完成APA格式（第七版）的改寫",
+    "url": "https://gemini.google.com/gem/137bfThKu3webLbVwWPOgbtLOlFA0TEiV"
+  },
+  {
+    "id": "1AxnSDucCBAI2Nh5zbAatxCVPnl-9dS9v",
+    "name": "FunFun.AI-旅遊數位APP工具",
+    "category_id": "gamification",
+    "category_name": "遊戲化學習與教具",
+    "scenario": "將課堂知識點轉換為互動小遊戲、設計課堂闖關活動、逃脫解謎或生成教學氛圍音樂時。",
+    "guidance": "1. 提供學科知識點與欲測驗的核心概念。\n2. 說明遊戲玩法機制（如網頁點擊測驗、文字冒險、角色扮演）。\n3. 指定難度、通關門檻與過關獎勵反饋機制。",
+    "example": "請把國小五年級社會「台灣自然資源」設計成一個單一檔案的 HTML5 互動選擇題闖關網頁遊戲，答對可解鎖下一關卡。",
+    "url": "https://gemini.google.com/gem/1AxnSDucCBAI2Nh5zbAatxCVPnl-9dS9v"
+  },
+  {
+    "id": "1DJLV1e7snqzJhUxFDl6g42kWqn2v4B39",
+    "name": "FunFun.AI-報導小幫手",
+    "category_id": "gamification",
+    "category_name": "遊戲化學習與教具",
+    "scenario": "訪談回來使用。",
+    "guidance": "1. 提供學科知識點與欲測驗的核心概念。\n2. 說明遊戲玩法機制（如網頁點擊測驗、文字冒險、角色扮演）。\n3. 指定難度、通關門檻與過關獎勵反饋機制。",
+    "example": "訪談回來使用。",
+    "url": "https://gemini.google.com/gem/1DJLV1e7snqzJhUxFDl6g42kWqn2v4B39"
+  },
+  {
+    "id": "1k7Ow-Qb7pSMiih9iTG0ZFY3iEmDjbg-y",
+    "name": "FunFun.AI-教育音樂生成工具",
+    "category_id": "gamification",
+    "category_name": "遊戲化學習與教具",
+    "scenario": "將課堂知識點轉換為互動小遊戲、設計課堂闖關活動、逃脫解謎或生成教學氛圍音樂時。",
+    "guidance": "1. 提供學科知識點與欲測驗的核心概念。\n2. 說明遊戲玩法機制（如網頁點擊測驗、文字冒險、角色扮演）。\n3. 指定難度、通關門檻與過關獎勵反饋機制。",
+    "example": "請把國小五年級社會「台灣自然資源」設計成一個單一檔案的 HTML5 互動選擇題闖關網頁遊戲，答對可解鎖下一關卡。",
+    "url": "https://gemini.google.com/gem/1k7Ow-Qb7pSMiih9iTG0ZFY3iEmDjbg-y"
+  },
+  {
+    "id": "1-OJV4R8rw1WXhMuic4fsCXsc3sEl5G4X",
+    "name": "FunFun.AI-Q版大頭貼生成",
+    "category_id": "school_admin",
+    "category_name": "行政公文與專案計畫",
+    "scenario": "起草學校公文簽呈、撰寫競爭型教育計畫書、校事會議調查記錄或個案輔導紀錄時。",
+    "guidance": "1. 說明公文或計畫性質（如函、簽呈、教學卓越計畫書）。\n2. 提供發文事由、辦理目的、法規依據與經費需求。\n3. 指定格式標準（如主旨、說明、辦法三段式）。",
+    "example": "請幫教務處起草一份向教育局申請「活化教學與數位深耕計畫」的標準公文簽呈，包含完整的主旨、說明與辦法。",
+    "url": "https://gemini.google.com/gem/1-OJV4R8rw1WXhMuic4fsCXsc3sEl5G4X"
+  },
+  {
+    "id": "16UtVcaeCvBdiEdwklUFjad6Q2iwHsz-E",
+    "name": "FunFun.AI-FormalHelp",
+    "category_id": "school_admin",
+    "category_name": "行政公文與專案計畫",
+    "scenario": "處室需要發函給外部單位、撰寫校內行政簽呈、經費請購或活動計畫書時。",
+    "guidance": "提供公文主旨、發文目的、來文依據與配合辦法，要求符合標準公文規範。",
+    "example": "請幫學務處起草一份向教育局申請「跨校創客營隊補助」的正式公文函稿，包含標準的主旨、說明與辦法。",
+    "url": "https://gemini.google.com/gem/16UtVcaeCvBdiEdwklUFjad6Q2iwHsz-E"
+  },
+  {
+    "id": "19wBxIgz7VzCEqk25JC-hDROFOlH4s9ZD",
+    "name": "RayStock AI 股票分析 v4.1 - 是 Ray 不是 Array",
+    "category_id": "school_admin",
+    "category_name": "行政公文與專案計畫",
+    "scenario": "輸入台股代號，即時查詢股價、三大法人動向、歷年股息，並提供 AI 綜合分析與評等。",
+    "guidance": "1. 說明公文或計畫性質（如函、簽呈、教學卓越計畫書）。\n2. 提供發文事由、辦理目的、法規依據與經費需求。\n3. 指定格式標準（如主旨、說明、辦法三段式）。",
+    "example": "輸入台股代號，即時查詢股價、三大法人動向、歷年股息，並提供 AI 綜合分析與評等。                                                                           \n                                                                              ...",
+    "url": "https://gemini.google.com/gem/19wBxIgz7VzCEqk25JC-hDROFOlH4s9ZD"
+  },
+  {
+    "id": "1GR-UGtZcls6MItMsiOuR9dil4Ux9C_MO",
+    "name": "FunFun.AI-自評日記小助手",
+    "category_id": "school_admin",
+    "category_name": "行政公文與專案計畫",
+    "scenario": "嗨！我是你的日記小助手，請給我你的日記唷！🤩",
+    "guidance": "1. 說明公文或計畫性質（如函、簽呈、教學卓越計畫書）。\n2. 提供發文事由、辦理目的、法規依據與經費需求。\n3. 指定格式標準（如主旨、說明、辦法三段式）。",
+    "example": "嗨！我是你的日記小助手，請給我你的日記唷！🤩",
+    "url": "https://gemini.google.com/gem/1GR-UGtZcls6MItMsiOuR9dil4Ux9C_MO"
+  },
+  {
+    "id": "1MMoW6jaLMkLp4qR_BfcZPaqaSOK44clf",
+    "name": "FunFun.AI-錄音編碼師",
+    "category_id": "school_admin",
+    "category_name": "行政公文與專案計畫",
+    "scenario": "起草學校公文簽呈、撰寫競爭型教育計畫書、校事會議調查記錄或個案輔導紀錄時。",
+    "guidance": "1. 說明公文或計畫性質（如函、簽呈、教學卓越計畫書）。\n2. 提供發文事由、辦理目的、法規依據與經費需求。\n3. 指定格式標準（如主旨、說明、辦法三段式）。",
+    "example": "請幫教務處起草一份向教育局申請「活化教學與數位深耕計畫」的標準公文簽呈，包含完整的主旨、說明與辦法。",
+    "url": "https://gemini.google.com/gem/1MMoW6jaLMkLp4qR_BfcZPaqaSOK44clf"
+  },
+  {
+    "id": "1OszazFMdXwsoPrNr2VjLDEmtzHEAhr8g",
+    "name": "FunFun.AI-極簡Q版彩色手繪塗鴉",
+    "category_id": "school_admin",
+    "category_name": "行政公文與專案計畫",
+    "scenario": "起草學校公文簽呈、撰寫競爭型教育計畫書、校事會議調查記錄或個案輔導紀錄時。",
+    "guidance": "1. 說明公文或計畫性質（如函、簽呈、教學卓越計畫書）。\n2. 提供發文事由、辦理目的、法規依據與經費需求。\n3. 指定格式標準（如主旨、說明、辦法三段式）。",
+    "example": "請幫教務處起草一份向教育局申請「活化教學與數位深耕計畫」的標準公文簽呈，包含完整的主旨、說明與辦法。",
+    "url": "https://gemini.google.com/gem/1OszazFMdXwsoPrNr2VjLDEmtzHEAhr8g"
+  },
+  {
+    "id": "1VN7OEAeHre581ZS3c0zmZUoZyk4Q_HhO",
+    "name": "FunFun.AI-教學計畫專家",
+    "category_id": "school_admin",
+    "category_name": "行政公文與專案計畫",
+    "scenario": "起草學校公文簽呈、撰寫競爭型教育計畫書、校事會議調查記錄或個案輔導紀錄時。",
+    "guidance": "1. 說明公文或計畫性質（如函、簽呈、教學卓越計畫書）。\n2. 提供發文事由、辦理目的、法規依據與經費需求。\n3. 指定格式標準（如主旨、說明、辦法三段式）。",
+    "example": "請幫教務處起草一份向教育局申請「活化教學與數位深耕計畫」的標準公文簽呈，包含完整的主旨、說明與辦法。",
+    "url": "https://gemini.google.com/gem/1VN7OEAeHre581ZS3c0zmZUoZyk4Q_HhO"
+  },
+  {
+    "id": "1XdjKsnUjckh8eDSjsBXggZrPed-e5P8f",
+    "name": "國小五年級社會探究學習",
+    "category_id": "school_admin",
+    "category_name": "行政公文與專案計畫",
+    "scenario": "起草學校公文簽呈、撰寫競爭型教育計畫書、校事會議調查記錄或個案輔導紀錄時。",
+    "guidance": "1. 說明公文或計畫性質（如函、簽呈、教學卓越計畫書）。\n2. 提供發文事由、辦理目的、法規依據與經費需求。\n3. 指定格式標準（如主旨、說明、辦法三段式）。",
+    "example": "請幫教務處起草一份向教育局申請「活化教學與數位深耕計畫」的標準公文簽呈，包含完整的主旨、說明與辦法。",
+    "url": "https://gemini.google.com/gem/1XdjKsnUjckh8eDSjsBXggZrPed-e5P8f"
+  },
+  {
+    "id": "1etrgLRx8Gbg7cuH7tWfB8OP-ddeQ-0yy",
+    "name": "FunFun.AI- GraduatePoet",
+    "category_id": "school_admin",
+    "category_name": "行政公文與專案計畫",
+    "scenario": "輸入「嗨」，開始使用。",
+    "guidance": "1. 說明公文或計畫性質（如函、簽呈、教學卓越計畫書）。\n2. 提供發文事由、辦理目的、法規依據與經費需求。\n3. 指定格式標準（如主旨、說明、辦法三段式）。",
+    "example": "輸入「嗨」，開始使用。",
+    "url": "https://gemini.google.com/gem/1etrgLRx8Gbg7cuH7tWfB8OP-ddeQ-0yy"
+  },
+  {
+    "id": "1m2j0G_Wz2U78_1UPeWWzxNadRYOqwfPN",
+    "name": "FunFun.AI-輔導紀錄撰寫機器人",
+    "category_id": "school_admin",
+    "category_name": "行政公文與專案計畫",
+    "scenario": "哈囉，我是輔導紀錄撰寫機器人，請簡述您與孩子之間發生的事件、或孩子的日常表現，我會幫您彙整成輔導紀錄。範例：小明，成績很好，上課突然情緒崩潰。（請謹慎使用）",
+    "guidance": "1. 說明公文或計畫性質（如函、簽呈、教學卓越計畫書）。\n2. 提供發文事由、辦理目的、法規依據與經費需求。\n3. 指定格式標準（如主旨、說明、辦法三段式）。",
+    "example": "哈囉，我是輔導紀錄撰寫機器人，請簡述您與孩子之間發生的事件、或孩子的日常表現，我會幫您彙整成輔導紀錄。範例：小明，成績很好，上課突然情緒崩潰。（請謹慎使用）",
+    "url": "https://gemini.google.com/gem/1m2j0G_Wz2U78_1UPeWWzxNadRYOqwfPN"
+  }
+]
